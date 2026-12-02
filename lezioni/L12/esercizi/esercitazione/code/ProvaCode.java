@@ -1,4 +1,8 @@
+package L12.esercizi.esercitazione.code;
+
 public class ProvaCode {
+
+
 
     /** Chi arriva prima e' servito prima. */
     public static void sportello(Coda<String> fila) {
@@ -24,5 +28,4 @@ public class ProvaCode {
         System.out.println(numeri.dequeue() + " " + numeri);
     }
 }
-package L12.esercizi.esercitazione.code;
 

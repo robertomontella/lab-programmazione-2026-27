@@ -1,3 +1,5 @@
+package L13.esercizi.esercitazione.rubrica;
+
 import java.io.FileNotFoundException;
 
 /** Carica rubrica.csv, aggiunge un contatto, salva e ricarica. */
@@ -23,3 +25,4 @@ public class ProvaRubrica {
         }
     }
 }
+

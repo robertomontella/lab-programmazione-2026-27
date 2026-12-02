@@ -1,4 +1,8 @@
+package L09.esercizi.esercitazione.simulatore;
+
 /** Un ventilatore: tre velocita`. */
+
+
 public class Ventilatore
         implements Accendibile, Regolabile {
 
@@ -58,5 +62,4 @@ public class Ventilatore
                 + velocita + "/" + MAX;
     }
 }
-package L09.esercizi.esercitazione.simulatore;
 

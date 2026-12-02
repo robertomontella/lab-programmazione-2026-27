@@ -1,4 +1,8 @@
+package L07.esercizi.esercitazione.forme;
+
 /** Un rettangolo E` UNA forma. */
+
+
 public class Rettangolo extends Forma {
 
     private final double base;
@@ -48,5 +52,4 @@ public class Rettangolo extends Forma {
                 + " " + base + " x " + altezza;
     }
 }
-package L07.esercizi.esercitazione.forme;
 

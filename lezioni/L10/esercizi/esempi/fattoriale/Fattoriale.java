@@ -1,4 +1,8 @@
+package L10.esercizi.esempi.fattoriale;
+
 /** Il fattoriale, ricorsivo. */
+
+
 public class Fattoriale {
 
     /** n!, con 0 <= n <= 12. */
@@ -19,5 +23,4 @@ public class Fattoriale {
         System.out.println(fattoriale(12));
     }
 }
-package L10.esercizi.esempi.fattoriale;
 

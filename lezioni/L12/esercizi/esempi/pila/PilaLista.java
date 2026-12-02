@@ -1,4 +1,8 @@
+package L12.esercizi.esempi.pila;
+
 /** Una pila realizzata con una lista collegata: la cima e' la testa. */
+
+
 public class PilaLista<T>
         implements Pila<T> {
 
@@ -35,5 +39,4 @@ public class PilaLista<T>
         return x;
     }
 }
-package L12.esercizi.esempi.pila;
 

@@ -1,4 +1,8 @@
+package L09.esercizi.esercitazione.simulatore;
+
 /** Dispositivi diversi, tutti Accendibile. */
+
+
 public class Simulatore {
 
     public static void main(String[] args) {
@@ -28,5 +32,4 @@ public class Simulatore {
                 + Accendibile.quantiAccesi(casa));
     }
 }
-package L09.esercizi.esercitazione.simulatore;
 

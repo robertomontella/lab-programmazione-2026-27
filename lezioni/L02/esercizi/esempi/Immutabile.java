@@ -1,4 +1,8 @@
+package L02.esercizi.esempi;
+
 /* Lezione 2 -- Le stringhe sono immutabili: i metodi restituiscono una NUOVA stringa. */
+
+
 public class Immutabile {
 
     public static void main(String[] args) {
@@ -22,5 +26,4 @@ public class Immutabile {
         System.out.println(saluto);          // ciao a tutti
     }
 }
-package L02.esercizi.esempi;
 

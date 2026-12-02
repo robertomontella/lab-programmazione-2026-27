@@ -1,4 +1,8 @@
+package L12.esercizi.esempi.lista;
+
 /** Una lista concatenata (linked list) di elementi di tipo T. */
+
+
 public class ListaConcatenata<T> {
 
     private Nodo<T> testa;   // null se vuota
@@ -78,5 +82,4 @@ public class ListaConcatenata<T> {
         return s + "]";
     }
 }
-package L12.esercizi.esempi.lista;
 

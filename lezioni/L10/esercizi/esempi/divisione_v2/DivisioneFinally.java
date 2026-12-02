@@ -1,4 +1,8 @@
+package L10.esercizi.esempi.divisione_v2;
+
 import java.util.InputMismatchException;
+
+
 import java.util.Scanner;
 
 /** Divisione intera: multi-catch e finally. */
@@ -20,5 +24,4 @@ public class DivisioneFinally {
         System.out.println("fine");
     }
 }
-package L10.esercizi.esempi.divisione_v2;
 

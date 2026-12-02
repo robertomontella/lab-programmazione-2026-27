@@ -1,4 +1,8 @@
+package L03.esercizi.esempi;
+
 /* Lezione 3 -- Anatomia di un metodo: intestazione, corpo, return. */
+
+
 import java.util.Scanner;
 
 public class Somma {
@@ -27,5 +31,4 @@ public class Somma {
         stampaRisultato("doppia somma", somma(ris, ris));
     }
 }
-package L03.esercizi.esempi;
 

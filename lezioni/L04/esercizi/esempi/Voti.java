@@ -1,4 +1,8 @@
+package L04.esercizi.esempi;
+
 /** Modulo: i voti d'esame in trentesimi. */
+
+
 public class Voti {
 
     public static final int MINIMO = 18;
@@ -19,5 +23,4 @@ public class Voti {
         return (int) (x + 0.5);
     }
 }
-package L04.esercizi.esempi;
 

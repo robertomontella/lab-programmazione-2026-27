@@ -1,4 +1,8 @@
+package L01.HW1.Calcolatrice.src;
+
 /*
+
+
 Calcolatrice.java: legge due numeri reali e un operatore (+ - * /) e stampa il risultato con 3
 decimali. Un metodo statico per ogni operazione; gestite la divisione per zero con un messaggio.
 */
@@ -38,5 +42,4 @@ public class App {
 
     }
 }
-package L01.HW1.Calcolatrice.src;
 

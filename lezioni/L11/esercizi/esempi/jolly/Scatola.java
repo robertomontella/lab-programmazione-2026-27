@@ -1,4 +1,8 @@
+package L11.esercizi.esempi.jolly;
+
 /** Contiene un oggetto di tipo T. */
+
+
 public class Scatola<T> {
 
     private T contenuto;
@@ -20,5 +24,4 @@ public class Scatola<T> {
         return "(" + contenuto + ")";
     }
 }
-package L11.esercizi.esempi.jolly;
 

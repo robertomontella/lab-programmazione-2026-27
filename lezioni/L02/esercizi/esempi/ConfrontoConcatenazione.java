@@ -1,4 +1,8 @@
+package L02.esercizi.esempi;
+
 /* Lezione 2 -- Perche` esiste StringBuilder? Un esperimento con System.nanoTime(). */
+
+
 public class ConfrontoConcatenazione {
 
     public static String conPiu(int n) {
@@ -34,5 +38,4 @@ public class ConfrontoConcatenazione {
         System.out.println("stesso contenuto? " + a.equals(b));
     }
 }
-package L02.esercizi.esempi;
 

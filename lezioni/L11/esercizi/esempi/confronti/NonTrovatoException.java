@@ -1,4 +1,8 @@
+package L11.esercizi.esempi.confronti;
+
 /** Sollevata da una ricerca: x non c'e'. */
+
+
 public class NonTrovatoException
         extends Exception {
 
@@ -6,5 +10,4 @@ public class NonTrovatoException
         super("non trovato: " + x);
     }
 }
-package L11.esercizi.esempi.confronti;
 

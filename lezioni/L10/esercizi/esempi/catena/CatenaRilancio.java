@@ -1,4 +1,8 @@
+package L10.esercizi.esempi.catena;
+
 /** secondo cattura e rilancia, primo gestisce. */
+
+
 public class CatenaRilancio {
 
     public static void main(String[] args) {
@@ -27,5 +31,4 @@ public class CatenaRilancio {
         throw new IllegalArgumentException("errore");
     }
 }
-package L10.esercizi.esempi.catena;
 

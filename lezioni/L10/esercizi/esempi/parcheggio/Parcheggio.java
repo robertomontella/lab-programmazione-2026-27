@@ -1,4 +1,8 @@
+package L10.esercizi.esempi.parcheggio;
+
 /** Un parcheggio con un numero fisso di posti. */
+
+
 public class Parcheggio {
 
     private final String nome;
@@ -25,5 +29,4 @@ public class Parcheggio {
         return nome + ": " + occupati + "/" + posti;
     }
 }
-package L10.esercizi.esempi.parcheggio;
 

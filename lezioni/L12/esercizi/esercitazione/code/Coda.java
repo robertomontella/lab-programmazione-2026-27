@@ -1,4 +1,8 @@
+package L12.esercizi.esercitazione.code;
+
 /** L'ADT coda (queue): politica FIFO. */
+
+
 public interface Coda<T> {
 
     /** Mette x in fondo. Pre: !isFull(). */
@@ -12,5 +16,4 @@ public interface Coda<T> {
 
     boolean isFull();
 }
-package L12.esercizi.esercitazione.code;
 

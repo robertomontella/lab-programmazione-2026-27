@@ -1,4 +1,8 @@
+package L12.esercizi.esempi.persone;
+
 import java.util.Comparator;
+
+
 
 public class ComparaPerCognome
         implements Comparator<Persona> {
@@ -10,5 +14,4 @@ public class ComparaPerCognome
         return ca.compareTo(cb);
     }
 }
-package L12.esercizi.esempi.persone;
 

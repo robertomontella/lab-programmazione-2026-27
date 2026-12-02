@@ -1,4 +1,8 @@
+package L03.HW3.Istogramma.src;
+
 /*
+
+
 Istogramma.java: legge n cifre (da 0 a 9) in un array e stampa, per ogni cifra, quante volte
 compare, con una riga di asterischi. Un metodo int[] contaCifre(int[] dati) che restituisce
 un array di 10 conteggi (il valore letto diventa un indice) e un metodo stampaIstogramma(int[]
@@ -87,5 +91,4 @@ public class App {
         in.close();
     }
 }
-package L03.HW3.Istogramma.src;
 

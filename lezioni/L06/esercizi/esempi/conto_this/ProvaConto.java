@@ -1,4 +1,8 @@
+package L06.esercizi.esempi.conto_this;
+
 /** Prova di ContoBancario: l'uso esplicito di this. */
+
+
 public class ProvaConto {
 
     public static void main(String[] args) {
@@ -12,5 +16,4 @@ public class ProvaConto {
         System.out.println(luca.getSaldo());               // 300.0
     }
 }
-package L06.esercizi.esempi.conto_this;
 

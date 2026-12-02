@@ -1,4 +1,8 @@
+package L11.esercizi.esempi.scatola_object;
+
 /** Contiene un oggetto qualsiasi. */
+
+
 public class Scatola {
 
     private Object contenuto;
@@ -15,5 +19,4 @@ public class Scatola {
         this.contenuto = contenuto;
     }
 }
-package L11.esercizi.esempi.scatola_object;
 

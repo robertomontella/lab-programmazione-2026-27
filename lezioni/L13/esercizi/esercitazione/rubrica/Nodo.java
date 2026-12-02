@@ -1,3 +1,5 @@
+package L13.esercizi.esercitazione.rubrica;
+
 /** Un nodo della lista concatenata: classe di servizio (lezione 12). */
 class Nodo<T> {
 
@@ -9,3 +11,4 @@ class Nodo<T> {
         prossimo = null;
     }
 }
+

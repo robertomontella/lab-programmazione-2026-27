@@ -1,4 +1,8 @@
+package L05.esercizi.esempi.counter_v3;
+
 /** Counter, versione 3: i metodi get e set. */
+
+
 public class Counter {
 
     private int value;   // valore corrente
@@ -44,5 +48,4 @@ public class Counter {
         value--;
     }
 }
-package L05.esercizi.esempi.counter_v3;
 

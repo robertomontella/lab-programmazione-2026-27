@@ -1,3 +1,5 @@
+package L13.esercizi.esempi.chiusura;
+
 import java.io.File;
 import java.io.FileNotFoundException;
 import java.util.Scanner;
@@ -23,3 +25,4 @@ public class ConFinally {
         }
     }
 }
+

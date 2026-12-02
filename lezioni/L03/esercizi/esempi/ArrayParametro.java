@@ -1,4 +1,8 @@
+package L03.esercizi.esempi;
+
 /* Lezione 3 -- Array come parametro e come valore di ritorno. */
+
+
 public class ArrayParametro {
 
     /** Modifica l'array del chiamante: riceve una copia del RIFERIMENTO. */
@@ -33,5 +37,4 @@ public class ArrayParametro {
         System.out.println("d[1] = " + d[1] + ", a[1] = " + a[1]);   // 40, 20
     }
 }
-package L03.esercizi.esempi;
 

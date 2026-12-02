@@ -1,4 +1,8 @@
+package L12.esercizi.esercitazione.code;
+
 /** Una coda realizzata con una lista collegata: si toglie dalla
+
+
     testa, si aggiunge dopo l'ultimo nodo, raggiunto con `coda`. */
 public class CodaLista<T>
         implements Coda<T> {
@@ -59,5 +63,4 @@ public class CodaLista<T>
         return s + "]";
     }
 }
-package L12.esercizi.esercitazione.code;
 

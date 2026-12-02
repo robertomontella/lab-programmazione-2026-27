@@ -1,4 +1,8 @@
+package L12.esercizi.esempi.pila;
+
 /** Un nodo di lista collegata: un dato e il riferimento al prossimo.
+
+
     Classe di servizio: visibile solo nel package (lezione 9). */
 class Nodo<T> {
 
@@ -10,5 +14,4 @@ class Nodo<T> {
         prossimo = null;
     }
 }
-package L12.esercizi.esempi.pila;
 

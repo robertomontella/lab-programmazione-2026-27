@@ -1,4 +1,8 @@
+package L07.esercizi.esempi.persona_v1;
+
 /** Uno studente E` UNA persona con matricola. */
+
+
 public class Studente extends Persona {
 
     private final String matricola;
@@ -22,5 +26,4 @@ public class Studente extends Persona {
                 + ", matricola " + matricola;
     }
 }
-package L07.esercizi.esempi.persona_v1;
 

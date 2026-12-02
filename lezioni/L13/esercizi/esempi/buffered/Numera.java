@@ -1,3 +1,5 @@
+package L13.esercizi.esempi.buffered;
+
 import java.io.BufferedReader;
 import java.io.FileReader;
 import java.io.IOException;
@@ -23,3 +25,4 @@ public class Numera {
         System.out.println("righe copiate: " + n);
     }
 }
+

@@ -1,4 +1,8 @@
+package L04.esercizi.esempi;
+
 import java.util.Arrays;
+
+
 
 public class UsaArrays {
     public static void main(String[] args) {
@@ -22,5 +26,4 @@ public class UsaArrays {
         System.out.println(Arrays.toString(d));
     }
 }
-package L04.esercizi.esempi;
 

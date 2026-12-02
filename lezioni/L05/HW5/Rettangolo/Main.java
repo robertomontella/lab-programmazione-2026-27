@@ -1,4 +1,8 @@
+package L05.HW5.Rettangolo;
+
 public class Main {
+
+
     public static void main(String[] args) {
         Rettangolo r1 = new Rettangolo(5.0, 3.0);
         Rettangolo r2 = new Rettangolo(10.0, 2.0);
@@ -16,5 +20,4 @@ public class Main {
         System.out.println("Secondo rettangolo: " + r2);
     }
 }
-package L05.HW5.Rettangolo;
 

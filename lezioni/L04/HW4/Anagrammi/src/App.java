@@ -1,4 +1,8 @@
+package L04.HW4.Anagrammi.src;
+
 /*
+
+
 Anagrammi.java: legge due frasi e dice se sono una l’anagramma dell’altra, ignorando spazi,
 punteggiatura e maiuscole (“Calendario” e “locandiera” lo sono). Un metodo char[]
 lettereOrdinate(String s) crea l’array delle sole lettere, rese minuscole con Character e
@@ -43,5 +47,4 @@ public class App {
         
     }
 }
-package L04.HW4.Anagrammi.src;
 

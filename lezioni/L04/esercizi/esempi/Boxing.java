@@ -1,4 +1,8 @@
+package L04.esercizi.esempi;
+
 public class Boxing {
+
+
 
     public static void azzera(Integer x) {
         x = 0;    // cambia solo la copia
@@ -25,5 +29,4 @@ public class Boxing {
         // int x = voti[1];   // NullPointerException
     }
 }
-package L04.esercizi.esempi;
 

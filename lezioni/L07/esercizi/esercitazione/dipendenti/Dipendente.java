@@ -1,4 +1,8 @@
+package L07.esercizi.esercitazione.dipendenti;
+
 /** Un dipendente: nome e stipendio base. */
+
+
 public class Dipendente {
 
     private final String nome;
@@ -35,5 +39,4 @@ public class Dipendente {
                 + stipendio();
     }
 }
-package L07.esercizi.esercitazione.dipendenti;
 

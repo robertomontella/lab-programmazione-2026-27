@@ -1,4 +1,8 @@
+package L09.esercizi.esempi.contabilita_v2;
+
 /** Un pagabile che si puo` pagare a rate. */
+
+
 public interface Rateizzabile extends Pagabile {
 
     int numeroRate();  // public abstract
@@ -7,5 +11,4 @@ public interface Rateizzabile extends Pagabile {
         return importo() / numeroRate();
     }
 }
-package L09.esercizi.esempi.contabilita_v2;
 

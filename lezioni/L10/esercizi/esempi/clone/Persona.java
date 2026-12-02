@@ -1,4 +1,8 @@
+package L10.esercizi.esempi.clone;
+
 /** Una persona clonabile, come nella lezione 8. */
+
+
 public class Persona implements Cloneable {
 
     private final String nome;
@@ -20,5 +24,4 @@ public class Persona implements Cloneable {
         return nome + " " + cognome;
     }
 }
-package L10.esercizi.esempi.clone;
 

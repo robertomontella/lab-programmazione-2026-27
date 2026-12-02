@@ -1,4 +1,8 @@
+package L01.esercizi.esempi;
+
 import java.util.Scanner;
+
+
 
 public class SommaNumeri {
 
@@ -17,5 +21,4 @@ public class SommaNumeri {
         return numero1 + numero2;
     }
 }
-package L01.esercizi.esempi;
 

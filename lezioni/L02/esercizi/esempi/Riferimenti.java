@@ -1,4 +1,8 @@
+package L02.esercizi.esempi;
+
 /* Lezione 2 -- Riferimenti: cosa contiene davvero una variabile String. */
+
+
 public class Riferimenti {
 
     public static void main(String[] args) {
@@ -19,5 +23,4 @@ public class Riferimenti {
         // System.out.println(nessuno.length());   // NullPointerException a run-time
     }
 }
-package L02.esercizi.esempi;
 

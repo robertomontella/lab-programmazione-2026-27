@@ -1,4 +1,8 @@
+package L06.esercizi.esempi.persona_v1;
+
 /** Il privacy leak: lo stato di mario cambia senza passare da Persona. */
+
+
 public class ProvaPersona {
 
     public static void main(String[] args) {
@@ -14,5 +18,4 @@ public class ProvaPersona {
         System.out.println(ora.getAnno());   // 1990
     }
 }
-package L06.esercizi.esempi.persona_v1;
 

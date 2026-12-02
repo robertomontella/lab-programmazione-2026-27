@@ -1,4 +1,8 @@
+package L11.esercizi.esercitazione.contenitore;
+
 import java.util.Arrays;
+
+
 
 /** Elementi di tipo T, senza limite di capienza. */
 public class Contenitore<T> {
@@ -56,5 +60,4 @@ public class Contenitore<T> {
                 Arrays.copyOf(elementi, quanti));
     }
 }
-package L11.esercizi.esercitazione.contenitore;
 

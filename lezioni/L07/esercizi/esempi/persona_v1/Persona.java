@@ -1,4 +1,8 @@
+package L07.esercizi.esempi.persona_v1;
+
 /** Una persona: nome e cognome. */
+
+
 public class Persona {
 
     private final String nome;
@@ -22,5 +26,4 @@ public class Persona {
         return nome + " " + cognome;
     }
 }
-package L07.esercizi.esempi.persona_v1;
 

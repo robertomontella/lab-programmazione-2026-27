@@ -1,4 +1,8 @@
+package L06.esercizi.esempi.counter_v5;
+
 public class Counter {
+
+
 
     public static final int DEFAULT_MAX = 10;
     private static int objCount;   // creati finora
@@ -74,5 +78,4 @@ public class Counter {
         return !equals(c);
     }
 }
-package L06.esercizi.esempi.counter_v5;
 

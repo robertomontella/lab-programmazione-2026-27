@@ -1,4 +1,8 @@
+package L05.esercizi.esercitazione;
+
 /** Programma di prova per la classe Studente. */
+
+
 public class ProvaStudente {
 
     /** LEGGE lo studente ricevuto e lo stampa. */
@@ -25,5 +29,4 @@ public class ProvaStudente {
         stampa(c);
     }
 }
-package L05.esercizi.esercitazione;
 

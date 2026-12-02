@@ -1,4 +1,8 @@
+package L01.esercizi.esempi;
+
 public class Saluta {
+
+
     public static void main(String[] args) {
         if (args.length == 0) {
             System.out.println("Uso: java Saluta <nome> [<nome> ...]");
@@ -9,5 +13,4 @@ public class Saluta {
         }
     }
 }
-package L01.esercizi.esempi;
 

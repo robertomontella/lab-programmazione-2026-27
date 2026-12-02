@@ -1,4 +1,8 @@
+package L04.esercizi.esercitazione;
+
 import java.util.Scanner;
+
+
 
 public class Frequenze {
     public static void main(String[] args) {
@@ -25,5 +29,4 @@ public class Frequenze {
         }
     }
 }
-package L04.esercizi.esercitazione;
 

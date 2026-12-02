@@ -1,4 +1,8 @@
+package L04.esercizi.esempi;
+
 public class Wrapper {
+
+
     public static void main(String[] args) {
         int n = 10;                       // il valore
         Integer w = Integer.valueOf(10);  // un oggetto
@@ -18,5 +22,4 @@ public class Wrapper {
         System.out.println(t + 1 + " " + bin);  // 421 1010
     }
 }
-package L04.esercizi.esempi;
 

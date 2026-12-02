@@ -1,3 +1,5 @@
+package L13.esercizi.esempi.lettura_v1;
+
 import java.io.File;
 import java.io.FileNotFoundException;
 import java.util.Scanner;
@@ -19,3 +21,4 @@ public class LeggiNumeri {
         System.out.println("somma " + somma);
     }
 }
+

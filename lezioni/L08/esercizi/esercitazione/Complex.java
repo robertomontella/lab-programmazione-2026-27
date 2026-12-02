@@ -1,4 +1,8 @@
+package L08.esercizi.esercitazione;
+
 /*Complex.java
+
+
 Un numero complesso è rappresentato nella forma a + bi, dove a è la parte reale e b la parte immaginaria.
 Realizzare la classe Complex, immutabile, con:
 
@@ -102,5 +106,4 @@ public String toString(){
     }
     
 }
-package L08.esercizi.esercitazione;
 

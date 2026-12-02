@@ -1,4 +1,8 @@
+package L04.esercizi.esempi;
+
 public class Caratteri {
+
+
     public static void main(String[] args) {
         char c = 'a';
         System.out.println((int) c);          // 97
@@ -20,5 +24,4 @@ public class Caratteri {
         System.out.println((char) ('e' - 'a' + 'A')); // E
     }
 }
-package L04.esercizi.esempi;
 

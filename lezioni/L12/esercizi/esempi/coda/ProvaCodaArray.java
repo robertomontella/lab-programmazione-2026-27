@@ -1,4 +1,8 @@
+package L12.esercizi.esempi.coda;
+
 public class ProvaCodaArray {
+
+
 
     public static void main(String[] args) {
         Coda<String> c = new CodaArray<>(4);
@@ -14,5 +18,4 @@ public class ProvaCodaArray {
         }
     }
 }
-package L12.esercizi.esempi.coda;
 

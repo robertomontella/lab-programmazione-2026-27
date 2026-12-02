@@ -1,4 +1,8 @@
+package L02.esercizi.esercitazione;
+
 /* Lezione 2 -- "Insieme, passo passo": il cifrario di Cesare.
+
+
    Ogni lettera viene sostituita con quella che si trova `chiave` posizioni piu` avanti
    nell'alfabeto (tornando all'inizio dopo la z). Gli altri caratteri restano uguali.
    Niente aritmetica sui caratteri: usiamo l'ALFABETO come stringa e indexOf/charAt. */
@@ -48,5 +52,4 @@ public class Cesare {
         System.out.println("Uguale? " + uguale);
     }
 }
-package L02.esercizi.esercitazione;
 

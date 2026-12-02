@@ -1,4 +1,8 @@
+package L11.esercizi.esempi.confrontabili;
+
 /** compareTo su String e sui wrapper: tutti Comparable. */
+
+
 public class Confrontabili {
 
     public static void main(String[] args) {
@@ -9,5 +13,4 @@ public class Confrontabili {
         System.out.println(d.compareTo(2.5));
     }
 }
-package L11.esercizi.esempi.confrontabili;
 

@@ -1,4 +1,8 @@
+package L04.esercizi.esercitazione;
+
 import java.util.Scanner;
+
+
 
 /** Punto di partenza: tutto nel main, con gli strumenti delle lezioni 1-3. */
 public class FrequenzeMonolite {
@@ -37,5 +41,4 @@ public class FrequenzeMonolite {
         }
     }
 }
-package L04.esercizi.esercitazione;
 

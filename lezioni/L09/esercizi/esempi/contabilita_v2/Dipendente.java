@@ -1,4 +1,8 @@
+package L09.esercizi.esempi.contabilita_v2;
+
 /** Un dipendente: va pagato lo stipendio. */
+
+
 public class Dipendente implements Pagabile {
 
     private final String nome;
@@ -24,5 +28,4 @@ public class Dipendente implements Pagabile {
         return "dipendente " + nome;
     }
 }
-package L09.esercizi.esempi.contabilita_v2;
 

@@ -1,4 +1,8 @@
+package L04.esercizi.esempi;
+
 public class Varargs {
+
+
 
     /** Pre: almeno un numero. */
     public static double media(double... numeri) {
@@ -32,5 +36,4 @@ public class Varargs {
         System.out.println(d + " " + m);
     }
 }
-package L04.esercizi.esempi;
 

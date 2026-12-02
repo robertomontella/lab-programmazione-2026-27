@@ -1,4 +1,8 @@
+package L08.esercizi.esempi.persona_v4;
+
 import java.util.Objects;
+
+
 
 /** Uno studente E` UNA persona con matricola. */
 public class Studente extends Persona {
@@ -35,5 +39,4 @@ public class Studente extends Persona {
                 matricola);
     }
 }
-package L08.esercizi.esempi.persona_v4;
 

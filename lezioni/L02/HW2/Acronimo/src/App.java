@@ -1,4 +1,8 @@
+package L02.HW2.Acronimo.src;
+
 /*
+
+
 Acronimo.java: legge una frase e stampa le iniziali delle parole in maiuscolo: “java virtual
 machine” JVM. Deve funzionare anche con spazi doppi o ai bordi (trim).
 */
@@ -32,5 +36,4 @@ public class App {
         System.out.print("\n");
     }
 }
-package L02.HW2.Acronimo.src;
 

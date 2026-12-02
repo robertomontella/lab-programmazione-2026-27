@@ -1,4 +1,8 @@
+package L06.esercizi.esempi.conto_this;
+
 /** Un conto corrente bancario (la classe della lezione 5, con this). */
+
+
 public class ContoBancario {
 
     private String intestatario;
@@ -63,5 +67,4 @@ public class ContoBancario {
         return true;
     }
 }
-package L06.esercizi.esempi.conto_this;
 

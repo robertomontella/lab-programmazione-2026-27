@@ -1,4 +1,8 @@
+package L04.HW4.Pagella;
+
 /*
+
+
 Pagella.java: i voti arrivano dalla riga di comando (java Pagella 28 30 24 27 30 18). Un
 metodo int[] inInteri(String[] testi) li converte con Integer.parseInt; il programma
 stampa i voti, i voti ordinati (su una copia), la media con 2 decimali, la mediana, la media
@@ -42,5 +46,4 @@ public class Pagella {
 
 }
 
-package L04.HW4.Pagella;
 

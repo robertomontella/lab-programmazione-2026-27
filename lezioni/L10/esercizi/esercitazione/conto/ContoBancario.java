@@ -1,4 +1,8 @@
+package L10.esercizi.esercitazione.conto;
+
 /** Un conto: errori con le eccezioni. */
+
+
 public class ContoBancario {
 
     private final String intestatario;
@@ -53,5 +57,4 @@ public class ContoBancario {
         return intestatario + ": saldo " + saldo;
     }
 }
-package L10.esercizi.esercitazione.conto;
 

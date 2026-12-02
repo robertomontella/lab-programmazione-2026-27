@@ -1,4 +1,8 @@
+package L03.esercizi.esercitazione;
+
 /* Lezione 3 -- "Commentiamo insieme": una piccola libreria di funzioni su array. */
+
+
 public class Vettori {
 
     public static void stampa(int[] v) {
@@ -93,5 +97,4 @@ public class Vettori {
         System.out.println("media(double[]) = " + media(d));
     }
 }
-package L03.esercizi.esercitazione;
 

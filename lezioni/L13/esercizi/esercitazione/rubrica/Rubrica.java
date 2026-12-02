@@ -1,3 +1,5 @@
+package L13.esercizi.esercitazione.rubrica;
+
 import java.io.File;
 import java.io.FileNotFoundException;
 import java.io.PrintWriter;
@@ -71,3 +73,4 @@ public class Rubrica {
         return s;
     }
 }
+

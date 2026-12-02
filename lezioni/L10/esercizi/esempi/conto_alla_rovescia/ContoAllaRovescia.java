@@ -1,4 +1,8 @@
+package L10.esercizi.esempi.conto_alla_rovescia;
+
 /** Ricorsione in coda e la sua versione iterativa. */
+
+
 public class ContoAllaRovescia {
 
     public static void contoAllaRovescia(int n) {
@@ -23,5 +27,4 @@ public class ContoAllaRovescia {
         contoIterativo(3);
     }
 }
-package L10.esercizi.esempi.conto_alla_rovescia;
 

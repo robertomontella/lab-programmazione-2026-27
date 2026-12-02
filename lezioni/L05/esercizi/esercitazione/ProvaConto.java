@@ -1,4 +1,8 @@
+package L05.esercizi.esercitazione;
+
 /** Programma di prova per la classe ContoBancario. */
+
+
 public class ProvaConto {
 
     /** LEGGE il conto ricevuto e lo stampa su una riga. */
@@ -22,5 +26,4 @@ public class ProvaConto {
         stampa(luca);
     }
 }
-package L05.esercizi.esercitazione;
 

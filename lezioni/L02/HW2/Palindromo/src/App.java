@@ -1,4 +1,8 @@
+package L02.HW2.Palindromo.src;
+
 /*
+
+
 Palindromo.java: legge una frase e dice se `e palindroma ignorando spazi, maiuscole e
 punteggiatura (“I topi non avevano nipoti” lo `e). Un metodo soloLettere(String) che
 costruisce con StringBuilder la versione “pulita”, poi la logica di AnalisiParola.
@@ -48,5 +52,4 @@ public class App {
     }
 }
 
-package L02.HW2.Palindromo.src;
 

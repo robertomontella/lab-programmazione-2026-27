@@ -1,4 +1,8 @@
+package L10.esercizi.esempi.divisione_v2;
+
 import java.util.InputMismatchException;
+
+
 import java.util.Scanner;
 
 /** Divisione intera: gli errori sono gestiti con try e catch. */
@@ -24,5 +28,4 @@ public class Divisione {
         System.out.println("fine");
     }
 }
-package L10.esercizi.esempi.divisione_v2;
 

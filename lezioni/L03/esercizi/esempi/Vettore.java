@@ -1,4 +1,8 @@
+package L03.esercizi.esempi;
+
 /* Lezione 3 -- Array monodimensionali: creazione, valori di default, length, for potenziato. */
+
+
 public class Vettore {
 
     public static void main(String[] args) {
@@ -27,5 +31,4 @@ public class Vettore {
         System.out.println("ultimo = " + voti[voti.length - 1]);
     }
 }
-package L03.esercizi.esempi;
 

@@ -1,4 +1,8 @@
+package L09.esercizi.esercitazione.simulatore;
+
 /** Ha un livello regolabile a passi. */
+
+
 public interface Regolabile {
 
     void alza();
@@ -7,5 +11,4 @@ public interface Regolabile {
 
     int getLivello();
 }
-package L09.esercizi.esercitazione.simulatore;
 

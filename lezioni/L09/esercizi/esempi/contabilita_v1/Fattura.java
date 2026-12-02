@@ -1,4 +1,8 @@
+package L09.esercizi.esempi.contabilita_v1;
+
 /** Una fattura: quantita` per prezzo. */
+
+
 public class Fattura implements Pagabile {
 
     private final String numero;
@@ -22,5 +26,4 @@ public class Fattura implements Pagabile {
         return "fattura " + numero;
     }
 }
-package L09.esercizi.esempi.contabilita_v1;
 

@@ -1,4 +1,8 @@
+package L01.esercizi.esempi;
+
 import java.util.Scanner;
+
+
 
 /* Versione "migliorata" discussa in aula:
    l'input resta nel main, il calcolo e` isolato in un metodo. */
@@ -19,5 +23,4 @@ public class SommaNumeriV2 {
         in.close();
     }
 }
-package L01.esercizi.esempi;
 

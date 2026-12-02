@@ -1,4 +1,8 @@
+package L11.esercizi.esempi.coppia;
+
 public class ProvaCoppia {
+
+
 
     public static void main(String[] args) {
         Coppia<String, Integer> esame =
@@ -14,5 +18,4 @@ public class ProvaCoppia {
         System.out.println(nome.length());
     }
 }
-package L11.esercizi.esempi.coppia;
 

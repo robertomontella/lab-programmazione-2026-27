@@ -1,4 +1,8 @@
+package L08.esercizi.esempi.relazioni;
+
 /** Biblioteca HA DEI libri: aggregazione. */
+
+
 public class Biblioteca {
 
     private final String nome;
@@ -34,5 +38,4 @@ public class Biblioteca {
         return s;
     }
 }
-package L08.esercizi.esempi.relazioni;
 

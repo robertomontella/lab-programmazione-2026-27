@@ -1,4 +1,8 @@
+package L09.esercizi.esercitazione.simulatore;
+
 /** Un allarme: acceso o spento. */
+
+
 class Allarme implements Accendibile {
 
     private boolean attivo;
@@ -30,5 +34,4 @@ class Allarme implements Accendibile {
         return "allarme: disattivo";
     }
 }
-package L09.esercizi.esercitazione.simulatore;
 

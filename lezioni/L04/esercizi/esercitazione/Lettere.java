@@ -1,4 +1,8 @@
+package L04.esercizi.esercitazione;
+
 /** Modulo: le 26 lettere come indici. */
+
+
 public class Lettere {
 
     public static final int QUANTE = 26;
@@ -31,5 +35,4 @@ public class Lettere {
         return c - 'a';
     }
 }
-package L04.esercizi.esercitazione;
 

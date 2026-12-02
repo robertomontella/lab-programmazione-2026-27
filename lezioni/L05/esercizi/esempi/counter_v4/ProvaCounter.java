@@ -1,4 +1,8 @@
+package L05.esercizi.esempi.counter_v4;
+
 /** Programma di prova per Counter, versione 4. */
+
+
 public class ProvaCounter {
     public static void main(String[] args) {
         Counter c = new Counter(2);
@@ -23,5 +27,4 @@ public class ProvaCounter {
         System.out.println(c.getValue());   // 0
     }
 }
-package L05.esercizi.esempi.counter_v4;
 

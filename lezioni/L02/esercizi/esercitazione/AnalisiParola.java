@@ -1,4 +1,8 @@
+package L02.esercizi.esercitazione;
+
 /* Lezione 2 -- "Commentiamo insieme": analisi di una parola letta da tastiera. */
+
+
 import java.util.Scanner;
 
 public class AnalisiParola {
@@ -43,5 +47,4 @@ public class AnalisiParola {
         System.out.printf("Stessi estremi? %b%n", prima == ultima);
     }
 }
-package L02.esercizi.esercitazione;
 

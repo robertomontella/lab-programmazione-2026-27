@@ -1,4 +1,8 @@
+package L01.esercizi.esempi;
+
 import java.util.Scanner;   // la classe Scanner sta nel package java.util
+
+
 
 public class Eta {
     public static void main(String[] args) {
@@ -11,5 +15,4 @@ public class Eta {
         in.close();                            // chiusura (buona pratica)
     }
 }
-package L01.esercizi.esempi;
 

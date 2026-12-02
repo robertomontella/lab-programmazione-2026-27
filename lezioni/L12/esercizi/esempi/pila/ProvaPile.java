@@ -1,4 +1,8 @@
+package L12.esercizi.esempi.pila;
+
 public class ProvaPile {
+
+
 
     public static void main(String[] args) {
         Pila<String> p = new PilaArray<>(2);
@@ -17,5 +21,4 @@ public class ProvaPile {
         System.out.println(q.isEmpty());
     }
 }
-package L12.esercizi.esempi.pila;
 

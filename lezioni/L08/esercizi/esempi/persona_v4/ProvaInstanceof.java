@@ -1,4 +1,8 @@
+package L08.esercizi.esempi.persona_v4;
+
 /** getClass e instanceof: la classe dell'oggetto a tempo di esecuzione. */
+
+
 public class ProvaInstanceof {
 
     /** LEGGE x: se porta a uno studente,
@@ -27,5 +31,4 @@ public class ProvaInstanceof {
         stampaMatricola(q);
     }
 }
-package L08.esercizi.esempi.persona_v4;
 

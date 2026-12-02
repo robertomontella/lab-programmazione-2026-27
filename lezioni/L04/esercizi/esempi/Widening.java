@@ -1,4 +1,8 @@
+package L04.esercizi.esempi;
+
 public class Widening {
+
+
 
     public static double meta(double x) {
         return x / 2;
@@ -20,5 +24,4 @@ public class Widening {
         // char k = i;   // ERRORE: int -> char
     }
 }
-package L04.esercizi.esempi;
 

@@ -1,4 +1,8 @@
+package L11.esercizi.esempi.jolly;
+
 /** Il carattere jolly ? (con la Scatola<T> di esempi/scatola). */
+
+
 public class Scatole {
 
     /** Stampa il contenuto di ogni scatola. */
@@ -19,5 +23,4 @@ public class Scatole {
         System.out.println(c);
     }
 }
-package L11.esercizi.esempi.jolly;
 

@@ -1,4 +1,8 @@
+package L09.esercizi.esercitazione.simulatore;
+
 /** Una lampada: luce regolabile da 1 a 10. */
+
+
 public class Lampada
         implements Accendibile, Regolabile {
 
@@ -58,5 +62,4 @@ public class Lampada
                 + luce + "/" + MAX;
     }
 }
-package L09.esercizi.esercitazione.simulatore;
 

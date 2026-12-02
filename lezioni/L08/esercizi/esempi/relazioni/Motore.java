@@ -1,4 +1,8 @@
+package L08.esercizi.esempi.relazioni;
+
 /** Il motore di un'auto: cilindrata in cc, acceso o spento. */
+
+
 public class Motore {
 
     private final int cilindrata;
@@ -33,5 +37,4 @@ public class Motore {
         return cilindrata + " cc, spento";
     }
 }
-package L08.esercizi.esempi.relazioni;
 

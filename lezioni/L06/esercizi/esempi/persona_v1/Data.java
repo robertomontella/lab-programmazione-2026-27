@@ -1,4 +1,8 @@
+package L06.esercizi.esempi.persona_v1;
+
 /** Una data. Modificabile: ha i metodi set. */
+
+
 public class Data {
 
     private int giorno;
@@ -40,5 +44,4 @@ public class Data {
         this.anno = anno;
     }
 }
-package L06.esercizi.esempi.persona_v1;
 

@@ -1,4 +1,8 @@
+package L06.esercizi.esempi.persona_v1;
+
 /** Una persona con la sua data di nascita. Versione con privacy leak. */
+
+
 public class Persona {
 
     private final String nome;
@@ -17,5 +21,4 @@ public class Persona {
         return nascita;
     }
 }
-package L06.esercizi.esempi.persona_v1;
 

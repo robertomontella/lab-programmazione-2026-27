@@ -1,4 +1,8 @@
+package L01.esercizi.esempi;
+
 /* Prima classe di esempio: illustra il metodo main
+
+
    e i passi di sviluppo di un'applicazione Java. */
 public class HelloWorld {
 
@@ -7,5 +11,4 @@ public class HelloWorld {
         System.out.println("Welcome to Java!");
     }
 }
-package L01.esercizi.esempi;
 

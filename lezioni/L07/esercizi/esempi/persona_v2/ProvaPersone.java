@@ -1,4 +1,8 @@
+package L07.esercizi.esempi.persona_v2;
+
 /** Prova della versione 2: protected si vede nelle sottoclassi
+
+
  *  e nelle classi della stessa cartella (stesso package, lezione 9). */
 public class ProvaPersone {
 
@@ -8,5 +12,4 @@ public class ProvaPersone {
         System.out.println(s.nome);   // compila: stessa cartella
     }
 }
-package L07.esercizi.esempi.persona_v2;
 

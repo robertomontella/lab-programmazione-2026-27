@@ -1,4 +1,8 @@
+package L10.esercizi.esempi.catena;
+
 /** Un'eccezione risale la catena delle chiamate. */
+
+
 public class Catena {
 
     public static void main(String[] args) {
@@ -17,5 +21,4 @@ public class Catena {
         throw new IllegalArgumentException("errore");
     }
 }
-package L10.esercizi.esempi.catena;
 

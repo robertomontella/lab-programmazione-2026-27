@@ -1,4 +1,8 @@
+package L02.esercizi.esempi;
+
 /* Lezione 2 -- StringBuilder: una sequenza di caratteri MODIFICABILE. */
+
+
 public class UsaStringBuilder {
 
     public static void main(String[] args) {
@@ -26,5 +30,4 @@ public class UsaStringBuilder {
         System.out.println(alfabeto);     // abcdefghijklmnopqrstuvwxyz
     }
 }
-package L02.esercizi.esempi;
 

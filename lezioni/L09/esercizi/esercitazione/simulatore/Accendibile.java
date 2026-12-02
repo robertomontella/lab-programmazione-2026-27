@@ -1,4 +1,8 @@
+package L09.esercizi.esercitazione.simulatore;
+
 /** Un dispositivo: si accende e spegne. */
+
+
 public interface Accendibile {
 
     void accendi();
@@ -27,5 +31,4 @@ public interface Accendibile {
         return n;
     }
 }
-package L09.esercizi.esercitazione.simulatore;
 

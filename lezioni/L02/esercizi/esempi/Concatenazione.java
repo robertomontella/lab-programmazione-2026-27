@@ -1,4 +1,8 @@
+package L02.esercizi.esempi;
+
 /* Lezione 2 -- Concatenazione con + e conversione automatica in stringa. */
+
+
 public class Concatenazione {
 
     public static void main(String[] args) {
@@ -29,5 +33,4 @@ public class Concatenazione {
         System.out.println(daStringa + 1);             // 43
     }
 }
-package L02.esercizi.esempi;
 

@@ -1,4 +1,8 @@
+package L08.esercizi.esercitazione;
+
 import java.util.Objects;
+
+
 
 /** Un indirizzo: via e citta`. */
 public class Indirizzo implements Cloneable {
@@ -56,5 +60,4 @@ public class Indirizzo implements Cloneable {
         return (Indirizzo) super.clone();
     }
 }
-package L08.esercizi.esercitazione;
 

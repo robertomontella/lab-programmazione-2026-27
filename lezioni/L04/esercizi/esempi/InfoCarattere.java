@@ -1,4 +1,8 @@
+package L04.esercizi.esempi;
+
 public class InfoCarattere {
+
+
     public static void main(String[] args) {
         String s = "Aula T2, ore 9:30";
         int lettere = 0;
@@ -24,5 +28,4 @@ public class InfoCarattere {
         System.out.println(m + " " + r);
     }
 }
-package L04.esercizi.esempi;
 

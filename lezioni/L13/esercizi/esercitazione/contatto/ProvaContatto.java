@@ -1,3 +1,5 @@
+package L13.esercizi.esercitazione.contatto;
+
 import java.io.File;
 import java.io.FileNotFoundException;
 import java.io.PrintWriter;
@@ -27,3 +29,4 @@ public class ProvaContatto {
         }
     }
 }
+

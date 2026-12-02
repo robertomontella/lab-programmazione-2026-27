@@ -1,4 +1,8 @@
+package L03.esercizi.esempi;
+
 /* Lezione 3 -- Variabili locali e visibilita` dei blocchi. */
+
+
 public class Visibilita {
 
     public static int raddoppia(int x) {   // x e` locale al metodo
@@ -18,5 +22,4 @@ public class Visibilita {
         System.out.println("totale = " + totale);   // 12
     }
 }
-package L03.esercizi.esempi;
 

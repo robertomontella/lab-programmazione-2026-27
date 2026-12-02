@@ -1,4 +1,8 @@
+package L12.esercizi.esempi.persone;
+
 /** Modulo: il massimo di un array, dalla lezione 11. */
+
+
 public class Utili {
 
     /** Il massimo di v, non vuoto. */
@@ -13,5 +17,4 @@ public class Utili {
         return m;
     }
 }
-package L12.esercizi.esempi.persone;
 

@@ -1,4 +1,8 @@
+package L07.esercizi.esercitazione.forme;
+
 /** Un array di forme diverse, trattate tutte allo stesso modo. */
+
+
 public class ProvaForme {
 
     /** LEGGE l'array e somma le aree. */
@@ -44,5 +48,4 @@ public class ProvaForme {
         System.out.println(r.isQuadrato());
     }
 }
-package L07.esercizi.esercitazione.forme;
 

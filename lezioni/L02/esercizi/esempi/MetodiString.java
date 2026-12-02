@@ -1,4 +1,8 @@
+package L02.esercizi.esempi;
+
 /* Lezione 2 -- I metodi principali della classe String. */
+
+
 public class MetodiString {
 
     public static void main(String[] args) {
@@ -31,5 +35,4 @@ public class MetodiString {
         System.out.println("\"Zoe\".compareTo(\"anna\") = " + "Zoe".compareTo("anna")); // < 0: 'Z' < 'a'
     }
 }
-package L02.esercizi.esempi;
 

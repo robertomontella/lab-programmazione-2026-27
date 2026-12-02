@@ -1,4 +1,8 @@
+package L10.esercizi.esercitazione.conto;
+
 import java.util.InputMismatchException;
+
+
 import java.util.Scanner;
 
 /** Prova di ContoBancario: input robusto ed eccezioni. */
@@ -40,5 +44,4 @@ public class ProvaConto {
         System.out.println(anna + ", " + luca);
     }
 }
-package L10.esercizi.esercitazione.conto;
 

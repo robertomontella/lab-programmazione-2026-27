@@ -1,4 +1,8 @@
+package L03.esercizi.esercitazione;
+
 /* Lezione 3 -- "Insieme, passo passo": matrici (lettura, stampa, trasposta, somma). */
+
+
 import java.util.Scanner;
 
 public class Matrici {
@@ -73,5 +77,4 @@ public class Matrici {
         }
     }
 }
-package L03.esercizi.esercitazione;
 

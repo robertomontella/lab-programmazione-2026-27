@@ -1,3 +1,5 @@
+package L13.esercizi.esempi.eccezioni;
+
 import java.io.File;
 import java.io.FileNotFoundException;
 import java.util.Scanner;
@@ -18,3 +20,4 @@ public class Apri {
         System.out.println("fine");
     }
 }
+

@@ -1,4 +1,8 @@
+package L08.esercizi.esercitazione;
+
 /** Copia profonda di una persona con indirizzo. */
+
+
 public class ProvaPersone {
 
     public static void main(String[] args)
@@ -18,5 +22,4 @@ public class ProvaPersone {
         System.out.println(p.getCitta());
     }
 }
-package L08.esercizi.esercitazione;
 

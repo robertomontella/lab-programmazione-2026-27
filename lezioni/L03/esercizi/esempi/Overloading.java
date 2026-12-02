@@ -1,4 +1,8 @@
+package L03.esercizi.esempi;
+
 /* Lezione 3 -- Overloading: stesso nome, firme diverse. */
+
+
 public class Overloading {
 
     public static int quadrato(int x) {
@@ -38,5 +42,4 @@ public class Overloading {
         stampa(3.14f);       // nessuna stampa(float): float -> double
     }
 }
-package L03.esercizi.esempi;
 

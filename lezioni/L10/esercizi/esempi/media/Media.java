@@ -1,4 +1,8 @@
+package L10.esercizi.esempi.media;
+
 /** Chi rileva il problema (media) e chi lo gestisce (main). */
+
+
 public class Media {
 
     /** La media di v, che non deve essere vuoto. */
@@ -25,5 +29,4 @@ public class Media {
         }
     }
 }
-package L10.esercizi.esempi.media;
 

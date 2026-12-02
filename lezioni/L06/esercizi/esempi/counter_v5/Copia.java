@@ -1,4 +1,8 @@
+package L06.esercizi.esempi.counter_v5;
+
 /** Copia di riferimenti e copia di oggetti. */
+
+
 public class Copia {
 
     public static void main(String[] args) {
@@ -16,5 +20,4 @@ public class Copia {
         System.out.println(d.getValue());   // 2
     }
 }
-package L06.esercizi.esempi.counter_v5;
 

@@ -1,4 +1,8 @@
+package L06.esercizi.esercitazione;
+
 /** Un punto del piano. Immutabile. */
+
+
 public class Point2D {
 
     /** L'origine: una costante condivisa. */
@@ -49,5 +53,4 @@ public class Point2D {
         return !equals(p);
     }
 }
-package L06.esercizi.esercitazione;
 

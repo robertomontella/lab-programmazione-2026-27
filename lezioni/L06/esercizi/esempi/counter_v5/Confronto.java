@@ -1,4 +1,8 @@
+package L06.esercizi.esempi.counter_v5;
+
 /** Confronto di riferimenti e confronto di oggetti. */
+
+
 public class Confronto {
 
     public static void main(String[] args) {
@@ -15,5 +19,4 @@ public class Confronto {
         System.out.println(c.notEqual(d));   // true
     }
 }
-package L06.esercizi.esempi.counter_v5;
 

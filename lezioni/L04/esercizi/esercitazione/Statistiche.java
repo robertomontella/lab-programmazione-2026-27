@@ -1,4 +1,8 @@
+package L04.esercizi.esercitazione;
+
 import java.util.Arrays;
+
+
 
 /**
  * Modulo: statistiche su sequenze di interi.
@@ -56,5 +60,4 @@ public class Statistiche {
         return copia;
     }
 }
-package L04.esercizi.esercitazione;
 

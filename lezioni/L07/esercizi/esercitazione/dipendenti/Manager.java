@@ -1,4 +1,8 @@
+package L07.esercizi.esercitazione.dipendenti;
+
 /** Un manager E` UN dipendente con bonus. */
+
+
 public class Manager extends Dipendente {
 
     private final double bonus;   // mensile
@@ -25,5 +29,4 @@ public class Manager extends Dipendente {
                 + ", bonus " + bonus;
     }
 }
-package L07.esercizi.esercitazione.dipendenti;
 

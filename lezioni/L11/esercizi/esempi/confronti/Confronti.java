@@ -1,4 +1,8 @@
+package L11.esercizi.esempi.confronti;
+
 /** Quanti confronti fanno le due ricerche nel caso peggiore. */
+
+
 public class Confronti {
 
     private static int confronti = 0;
@@ -52,5 +56,4 @@ public class Confronti {
         }
     }
 }
-package L11.esercizi.esempi.confronti;
 

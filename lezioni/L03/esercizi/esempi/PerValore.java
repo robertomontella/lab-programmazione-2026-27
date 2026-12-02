@@ -1,4 +1,8 @@
+package L03.esercizi.esempi;
+
 /* Lezione 3 -- Il passaggio dei parametri: sempre per valore. */
+
+
 public class PerValore {
 
     public static void azzera(int i) {
@@ -24,5 +28,4 @@ public class PerValore {
         System.out.println("dopo:  nome vale " + nome);    // ancora diego
     }
 }
-package L03.esercizi.esempi;
 

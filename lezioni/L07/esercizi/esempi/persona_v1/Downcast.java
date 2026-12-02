@@ -1,4 +1,8 @@
+package L07.esercizi.esempi.persona_v1;
+
 /** Downcasting: dal riferimento alla superclasse a quello alla sottoclasse. */
+
+
 public class Downcast {
 
     public static void main(String[] args) {
@@ -14,5 +18,4 @@ public class Downcast {
         System.out.println(t.getMatricola());
     }
 }
-package L07.esercizi.esempi.persona_v1;
 

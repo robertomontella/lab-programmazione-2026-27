@@ -1,4 +1,8 @@
+package L07.esercizi.esempi.persona_v1;
+
 /** Upcasting, binding dinamico e array polimorfico. */
+
+
 public class Polimorfismo {
 
     /** LEGGE la persona ricevuta e la stampa. */
@@ -24,5 +28,4 @@ public class Polimorfismo {
         }
     }
 }
-package L07.esercizi.esempi.persona_v1;
 

@@ -1,4 +1,8 @@
+package L02.HW2.ContaCaratteri.src;
+
 /*
+
+
 ContaCaratteri.java: legge una frase (nextLine) e stampa quante vocali, consonanti, cifre,
 spazi e altri caratteri contiene, pi`u il numero (approssimato) di parole. Un metodo static
 boolean per ogni categoria: isVocale(char), isLettera(char), isCifra(char).
@@ -55,5 +59,4 @@ else return false;
     System.out.printf("Vocali: %d\nConsonanti: %d\nCifre: %d\nSpazi: %d\nParole: %d\n", Vocals, Cons, Cifre, Spazi,Spazi+1);
     }
 }
-package L02.HW2.ContaCaratteri.src;
 

@@ -1,4 +1,8 @@
+package L10.esercizi.esercitazione.conto;
+
 /** Sollevata se il saldo non basta. */
+
+
 public class SaldoInsufficienteException
         extends Exception {
 
@@ -15,5 +19,4 @@ public class SaldoInsufficienteException
         return mancante;
     }
 }
-package L10.esercizi.esercitazione.conto;
 

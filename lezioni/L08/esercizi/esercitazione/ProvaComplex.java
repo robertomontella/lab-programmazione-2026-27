@@ -1,4 +1,8 @@
+package L08.esercizi.esercitazione;
+
 import java.util.Arrays;
+
+
 
 /** Prova di Complex: toString, equals, hashCode. */
 public class ProvaComplex {
@@ -24,5 +28,4 @@ public class ProvaComplex {
         System.out.println(Arrays.equals(a, b));
     }
 }
-package L08.esercizi.esercitazione;
 

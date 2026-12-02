@@ -1,4 +1,8 @@
+package L03.esercizi.esempi;
+
 /* Lezione 3 -- Array bidimensionali: matrici e array "frastagliati". */
+
+
 public class Matrice {
 
     public static void stampa(int[][] m) {
@@ -33,5 +37,4 @@ public class Matrice {
         System.out.println();
     }
 }
-package L03.esercizi.esempi;
 

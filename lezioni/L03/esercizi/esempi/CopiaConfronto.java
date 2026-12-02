@@ -1,4 +1,8 @@
+package L03.esercizi.esempi;
+
 /* Lezione 3 -- Copia e confronto di array: = e == lavorano sui riferimenti. */
+
+
 public class CopiaConfronto {
 
     public static void stampa(int[] v) {
@@ -37,5 +41,4 @@ public class CopiaConfronto {
         System.out.println("stessi elementi ? " + uguali);     // true
     }
 }
-package L03.esercizi.esempi;
 

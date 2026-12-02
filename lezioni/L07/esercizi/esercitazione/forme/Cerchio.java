@@ -1,4 +1,8 @@
+package L07.esercizi.esercitazione.forme;
+
 /** Un cerchio E` UNA forma. */
+
+
 public class Cerchio extends Forma {
 
     private final double raggio;
@@ -34,5 +38,4 @@ public class Cerchio extends Forma {
                 + ", raggio " + raggio;
     }
 }
-package L07.esercizi.esercitazione.forme;
 

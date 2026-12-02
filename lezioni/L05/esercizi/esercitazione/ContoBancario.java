@@ -1,4 +1,8 @@
+package L05.esercizi.esercitazione;
+
 /** Un conto corrente bancario. */
+
+
 public class ContoBancario {
 
     private String intestatario;
@@ -62,5 +66,4 @@ public class ContoBancario {
         return true;
     }
 }
-package L05.esercizi.esercitazione;
 

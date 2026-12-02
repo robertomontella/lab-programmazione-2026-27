@@ -1,4 +1,8 @@
+package L10.esercizi.esempi.quando;
+
 /** Un'eccezione al posto di un if: da evitare. */
+
+
 public class Quoziente {
 
     public static void main(String[] args) {
@@ -18,5 +22,4 @@ public class Quoziente {
         }
     }
 }
-package L10.esercizi.esempi.quando;
 

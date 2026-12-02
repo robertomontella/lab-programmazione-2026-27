@@ -1,4 +1,8 @@
+package L11.esercizi.esempi.ricerca_binaria;
+
 /** Modulo: ricerca di un intero in un array (ordinato, per la binaria). */
+
+
 public class RicercaBinaria {
 
     /** L'indice di x in v. */
@@ -68,5 +72,4 @@ public class RicercaBinaria {
         }
     }
 }
-package L11.esercizi.esempi.ricerca_binaria;
 

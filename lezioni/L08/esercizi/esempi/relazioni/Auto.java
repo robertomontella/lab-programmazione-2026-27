@@ -1,4 +1,8 @@
+package L08.esercizi.esempi.relazioni;
+
 /** Un'auto HA UN motore: composizione. */
+
+
 public class Auto {
 
     private final String targa;
@@ -31,5 +35,4 @@ public class Auto {
                 + ", motore " + motore;
     }
 }
-package L08.esercizi.esempi.relazioni;
 

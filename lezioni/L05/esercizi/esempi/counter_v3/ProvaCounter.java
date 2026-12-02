@@ -1,4 +1,8 @@
+package L05.esercizi.esempi.counter_v3;
+
 /** Programma di prova per Counter, versione 3. */
+
+
 public class ProvaCounter {
     public static void main(String[] args) {
         Counter b = new Counter();
@@ -19,5 +23,4 @@ public class ProvaCounter {
         // c.setValue(3);   // ERRORE: non esiste
     }
 }
-package L05.esercizi.esempi.counter_v3;
 

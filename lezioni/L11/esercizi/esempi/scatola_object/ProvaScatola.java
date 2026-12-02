@@ -1,4 +1,8 @@
+package L11.esercizi.esempi.scatola_object;
+
 /** Termina apposta con ClassCastException. */
+
+
 public class ProvaScatola {
 
     public static void main(String[] args) {
@@ -10,5 +14,4 @@ public class ProvaScatola {
         System.out.println(testo + " " + altro);
     }
 }
-package L11.esercizi.esempi.scatola_object;
 

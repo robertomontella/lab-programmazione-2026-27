@@ -1,4 +1,8 @@
+package L11.esercizi.esercitazione.contenitore;
+
 public class ProvaContenitore {
+
+
 
     public static void main(String[] args) {
         Contenitore<String> nomi = new Contenitore<>();
@@ -29,5 +33,4 @@ public class ProvaContenitore {
         System.out.println("media " + media);
     }
 }
-package L11.esercizi.esercitazione.contenitore;
 

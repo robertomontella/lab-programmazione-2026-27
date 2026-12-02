@@ -1,4 +1,8 @@
+package L03.esercizi.esempi;
+
 /* Lezione 3 -- Un array di riferimenti: String[] (come args!). */
+
+
 public class ArrayDiStringhe {
 
     public static void main(String[] args) {
@@ -24,5 +28,4 @@ public class ArrayDiStringhe {
         }
     }
 }
-package L03.esercizi.esempi;
 

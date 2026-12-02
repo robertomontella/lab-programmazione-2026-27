@@ -1,4 +1,8 @@
+package L01.esercizi.esempi;
+
 public class Geometria {
+
+
 
     // modificatori, tipo di ritorno, nome, parametri
     public static double areaCerchio(double r) {
@@ -15,5 +19,4 @@ public class Geometria {
         System.out.printf("Area: %.3f%n", a);
     }
 }
-package L01.esercizi.esempi;
 

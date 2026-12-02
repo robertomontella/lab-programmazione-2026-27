@@ -1,3 +1,5 @@
+package L13.esercizi.esercitazione.rubrica;
+
 /** Un contatto della rubrica: immutabile, in ordine per cognome e nome. */
 public class Contatto
         implements Comparable<Contatto> {
@@ -55,3 +57,4 @@ public class Contatto
         return new Contatto(campi[0], campi[1], campi[2]);
     }
 }
+

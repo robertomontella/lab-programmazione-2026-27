@@ -1,4 +1,8 @@
+package L10.esercizi.esempi.parcheggio;
+
 /** Il client cattura l'eccezione controllata. */
+
+
 public class ProvaParcheggio {
 
     public static void main(String[] args) {
@@ -14,5 +18,4 @@ public class ProvaParcheggio {
         System.out.println(p);
     }
 }
-package L10.esercizi.esempi.parcheggio;
 

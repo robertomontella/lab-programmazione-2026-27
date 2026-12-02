@@ -1,4 +1,8 @@
+package L12.esercizi.esempi.lista;
+
 public class ProvaLista {
+
+
 
     public static void main(String[] args) {
         ListaConcatenata<String> nomi = new ListaConcatenata<>();
@@ -18,5 +22,4 @@ public class ProvaLista {
         System.out.println(nomi + " " + nomi.isEmpty());
     }
 }
-package L12.esercizi.esempi.lista;
 

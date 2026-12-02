@@ -1,4 +1,8 @@
+package L12.esercizi.esercitazione.parentesi;
+
 public class ProvaParentesi {
+
+
 
     public static void main(String[] args) {
         String[] prove = { "(a + b) * [c - {d}]", "((a + b)",
@@ -9,5 +13,4 @@ public class ProvaParentesi {
         }
     }
 }
-package L12.esercizi.esercitazione.parentesi;
 

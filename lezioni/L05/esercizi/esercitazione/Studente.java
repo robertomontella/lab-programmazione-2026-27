@@ -1,4 +1,8 @@
+package L05.esercizi.esercitazione;
+
 /** Uno studente e i suoi esami. */
+
+
 public class Studente {
 
     private String nome;
@@ -61,5 +65,4 @@ public class Studente {
         return voto >= 18 && voto <= 30;
     }
 }
-package L05.esercizi.esercitazione;
 

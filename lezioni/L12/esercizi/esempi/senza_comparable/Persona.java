@@ -1,4 +1,8 @@
+package L12.esercizi.esempi.senza_comparable;
+
 /** Una persona SENZA ordine naturale: non implementa Comparable. */
+
+
 public class Persona {
 
     private final String nome;
@@ -30,5 +34,4 @@ public class Persona {
                 + " (" + eta + ")";
     }
 }
-package L12.esercizi.esempi.senza_comparable;
 

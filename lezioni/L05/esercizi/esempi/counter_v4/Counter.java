@@ -1,4 +1,8 @@
+package L05.esercizi.esempi.counter_v4;
+
 /** Counter, versione 4: i predicati sulle precondizioni. */
+
+
 public class Counter {
 
     private int value;   // valore corrente
@@ -54,5 +58,4 @@ public class Counter {
         return (value - 1) < 0;
     }
 }
-package L05.esercizi.esempi.counter_v4;
 

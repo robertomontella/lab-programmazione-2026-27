@@ -1,4 +1,8 @@
+package L12.esercizi.esempi.senza_comparable;
+
 import java.util.Arrays;
+
+
 
 /** Termina apposta con ClassCastException: Persona non e' Comparable. */
 public class ProvaSenzaComparable {
@@ -10,5 +14,4 @@ public class ProvaSenzaComparable {
         System.out.println(Arrays.toString(elenco));
     }
 }
-package L12.esercizi.esempi.senza_comparable;
 

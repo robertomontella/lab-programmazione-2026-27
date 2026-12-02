@@ -1,4 +1,8 @@
+package L08.esercizi.esempi.persona_v4;
+
 import java.util.Objects;
+
+
 
 /** Una persona: nome e cognome (versione 4: i metodi di Object ridefiniti). */
 public class Persona implements Cloneable {
@@ -51,5 +55,4 @@ public class Persona implements Cloneable {
         return (Persona) super.clone();
     }
 }
-package L08.esercizi.esempi.persona_v4;
 

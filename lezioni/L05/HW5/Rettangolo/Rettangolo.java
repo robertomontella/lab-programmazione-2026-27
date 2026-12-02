@@ -1,4 +1,8 @@
+package L05.HW5.Rettangolo;
+
 /*
+
+
 Rettangolo.java: base e altezza (double), sempre positive. Tre costruttori: senza argomenti (il
 rettangolo 1 × 1), con base e altezza (un valore non positivo diventa 1), di copia. Metodi get; metodi set
 che restituiscono false, senza modificare nulla, se il valore non `e positivo; area(), perimetro() e il
@@ -62,5 +66,4 @@ public class Rettangolo {
         return "\nBase = " + base + "\nAltezza = " + altezza + "\nArea = " + calcolaArea() + "\nPerimetro = " + calcolaPerimetro() + "\n";
     }
 }
-package L05.HW5.Rettangolo;
 

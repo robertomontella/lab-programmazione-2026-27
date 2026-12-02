@@ -1,4 +1,8 @@
+package L12.esercizi.esempi.persone;
+
 /** Una persona con nome, cognome ed eta'; l'ordine naturale e' per eta'. */
+
+
 public class Persona
         implements Comparable<Persona> {
 
@@ -37,5 +41,4 @@ public class Persona
                 + " (" + eta + ")";
     }
 }
-package L12.esercizi.esempi.persone;
 

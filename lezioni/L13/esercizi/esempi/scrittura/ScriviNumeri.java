@@ -1,3 +1,5 @@
+package L13.esercizi.esempi.scrittura;
+
 import java.io.FileNotFoundException;
 import java.io.PrintWriter;
 
@@ -15,3 +17,4 @@ public class ScriviNumeri {
         System.out.println("scritti " + v.length);
     }
 }
+

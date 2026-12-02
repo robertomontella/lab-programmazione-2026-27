@@ -1,4 +1,8 @@
+package L06.esercizi.esercitazione;
+
 /** Prova di Circle. */
+
+
 public class ProvaCircle {
 
     /** LEGGE il cerchio ricevuto e lo stampa su una riga. */
@@ -27,5 +31,4 @@ public class ProvaCircle {
         System.out.println(Circle.getObjCount());
     }
 }
-package L06.esercizi.esercitazione;
 

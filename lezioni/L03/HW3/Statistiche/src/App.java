@@ -1,4 +1,8 @@
+package L03.HW3.Statistiche.src;
+
 /*
+
+
 Statistiche.java: legge quanti voti si vogliono inserire, li mette in un array e stampa minimo,
 massimo, media (2 decimali) e quanti voti sono sopra la media. Un metodo per ogni statistica:
 minimo(int[]), massimo(int[]), media(int[]), quantiSopra(int[], double).
@@ -62,5 +66,4 @@ public class App {
     }
 }
  
-package L03.HW3.Statistiche.src;
 

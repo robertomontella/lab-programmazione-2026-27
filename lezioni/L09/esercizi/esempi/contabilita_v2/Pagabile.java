@@ -1,4 +1,8 @@
+package L09.esercizi.esempi.contabilita_v2;
+
 /** Qualcosa che va pagato: ha un importo. */
+
+
 public interface Pagabile {
 
     double importo();  // public abstract
@@ -11,5 +15,4 @@ public interface Pagabile {
         return somma;
     }
 }
-package L09.esercizi.esempi.contabilita_v2;
 

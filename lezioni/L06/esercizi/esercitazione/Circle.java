@@ -1,4 +1,8 @@
+package L06.esercizi.esercitazione;
+
 /** Un cerchio del piano. Immutabile. */
+
+
 public class Circle {
 
     private static int objCount;   // cerchi creati
@@ -57,5 +61,4 @@ public class Circle {
         return !equals(c);
     }
 }
-package L06.esercizi.esercitazione;
 

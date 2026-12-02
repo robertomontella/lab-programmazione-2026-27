@@ -1,4 +1,8 @@
+package L11.esercizi.esercitazione.ricerche;
+
 import java.util.Arrays;
+
+
 
 public class ProvaRicerche {
 
@@ -26,5 +30,4 @@ public class ProvaRicerche {
         // Ricerche.ricercaBinaria(interi, 2);   // errore
     }
 }
-package L11.esercizi.esercitazione.ricerche;
 

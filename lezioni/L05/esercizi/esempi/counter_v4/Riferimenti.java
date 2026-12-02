@@ -1,4 +1,8 @@
+package L05.esercizi.esempi.counter_v4;
+
 /** Copia, alias e oggetti senza riferimenti (usa Counter, versione 4). */
+
+
 public class Riferimenti {
     public static void main(String[] args) {
         Counter c = new Counter(4);
@@ -16,5 +20,4 @@ public class Riferimenti {
         System.out.println(c.getValue());      // 0
     }
 }
-package L05.esercizi.esempi.counter_v4;
 

@@ -1,4 +1,8 @@
+package L01.esercizi.esercitazione;
+
 import java.util.Scanner;
+
+
 
 public class Media {
 
@@ -20,5 +24,4 @@ public class Media {
         in.close();
     }
 }
-package L01.esercizi.esercitazione;
 

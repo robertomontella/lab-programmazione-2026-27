@@ -1,4 +1,8 @@
+package L06.esercizi.esercitazione;
+
 /** Prova di Point2D. */
+
+
 public class ProvaPoint2D {
 
     /** LEGGE il punto ricevuto e lo stampa. */
@@ -24,5 +28,4 @@ public class ProvaPoint2D {
         stampa("p", p);
     }
 }
-package L06.esercizi.esercitazione;
 

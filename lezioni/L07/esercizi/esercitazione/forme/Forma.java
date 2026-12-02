@@ -1,4 +1,8 @@
+package L07.esercizi.esercitazione.forme;
+
 /** Una forma piana, con un colore. Astratta:
+
+
  *  esistono solo cerchi, rettangoli... */
 public abstract class Forma {
 
@@ -26,5 +30,4 @@ public abstract class Forma {
         return "forma " + colore;
     }
 }
-package L07.esercizi.esercitazione.forme;
 

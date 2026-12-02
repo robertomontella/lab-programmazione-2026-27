@@ -1,4 +1,8 @@
+package L05.HW5.Libretto;
+
 /*
+
+
 Libretto.java: i voti stanno in un int[] private, con una variabile che conta gli elementi in uso.
 Costruttore Libretto(int capienza); aggiungi(int voto) restituisce false se il voto non `e fra 18 e
 30 o il libretto `e pieno; getQuanti(), il predicato isPieno(), media() e massimo() (0 se vuoto). Nessun
@@ -27,5 +31,4 @@ public class Main {
         System.out.println("--------------------------");
     }
 }
-package L05.HW5.Libretto;
 

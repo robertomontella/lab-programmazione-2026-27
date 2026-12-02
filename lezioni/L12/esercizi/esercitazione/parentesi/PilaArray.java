@@ -1,4 +1,8 @@
+package L12.esercizi.esercitazione.parentesi;
+
 /** Una pila realizzata con un array di capienza fissa. */
+
+
 public class PilaArray<T>
         implements Pila<T> {
 
@@ -40,5 +44,4 @@ public class PilaArray<T>
         return (T) elementi[cima];
     }
 }
-package L12.esercizi.esercitazione.parentesi;
 

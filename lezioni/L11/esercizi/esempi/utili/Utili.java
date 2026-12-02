@@ -1,4 +1,8 @@
+package L11.esercizi.esempi.utili;
+
 /** Modulo: metodi generici su array. */
+
+
 public class Utili {
 
     /** Il primo elemento di v, non vuoto. */
@@ -26,5 +30,4 @@ public class Utili {
         return m;
     }
 }
-package L11.esercizi.esempi.utili;
 

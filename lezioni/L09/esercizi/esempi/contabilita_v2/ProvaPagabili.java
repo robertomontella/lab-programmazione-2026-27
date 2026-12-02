@@ -1,4 +1,8 @@
+package L09.esercizi.esempi.contabilita_v2;
+
 /** Piu` interfacce, metodi default e static. */
+
+
 public class ProvaPagabili {
 
     public static void main(String[] args) {
@@ -12,5 +16,4 @@ public class ProvaPagabili {
         // System.out.println(f.totale()); // errore
     }
 }
-package L09.esercizi.esempi.contabilita_v2;
 

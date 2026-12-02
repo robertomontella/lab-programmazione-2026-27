@@ -1,4 +1,8 @@
+package L11.esercizi.esempi.scatola;
+
 public class ProvaScatola {
+
+
 
     public static void main(String[] args) {
         Scatola<String> s = new Scatola<>("ciao");
@@ -10,5 +14,4 @@ public class ProvaScatola {
         System.out.println(n + " " + doppio);
     }
 }
-package L11.esercizi.esempi.scatola;
 

@@ -1,4 +1,8 @@
+package L11.esercizi.esempi.limiti;
+
 /** I limiti dei generici (con la Scatola<T> di esempi/scatola). */
+
+
 public class Limiti {
 
     public static void main(String[] args) {
@@ -12,5 +16,4 @@ public class Limiti {
         // boolean b = o instanceof Scatola<String>;
     }
 }
-package L11.esercizi.esempi.limiti;
 

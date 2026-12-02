@@ -1,4 +1,8 @@
+package L02.esercizi.esempi;
+
 /* Lezione 2 -- Scorrere una stringa carattere per carattere con charAt. */
+
+
 public class ScorriStringa {
 
     /** Quante vocali (minuscole o maiuscole) contiene s? */
@@ -31,5 +35,4 @@ public class ScorriStringa {
         System.out.println("' ' compare " + conta(frase, ' ') + " volte");
     }
 }
-package L02.esercizi.esempi;
 

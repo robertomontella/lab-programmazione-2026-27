@@ -1,4 +1,8 @@
+package L04.esercizi.esempi;
+
 public class Narrowing {
+
+
     public static void main(String[] args) {
         double prezzo = 9.99;
         int euro = (int) prezzo;            // 9: tronca
@@ -17,5 +21,4 @@ public class Narrowing {
         System.out.println((int) strano);   // 37888
     }
 }
-package L04.esercizi.esempi;
 

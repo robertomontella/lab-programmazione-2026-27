@@ -1,4 +1,8 @@
+package L08.esercizi.esempi.persona_v4;
+
 import java.util.Arrays;
+
+
 
 /** equals(Object) ridefinito: funziona da qualunque riferimento. */
 public class ProvaEquals {
@@ -21,5 +25,4 @@ public class ProvaEquals {
                 == q.hashCode());
     }
 }
-package L08.esercizi.esempi.persona_v4;
 

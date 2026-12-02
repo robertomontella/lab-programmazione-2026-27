@@ -1,4 +1,8 @@
+package L09.esercizi.esempi.contabilita_v2;
+
 /** Una fattura: a rate e stampabile. */
+
+
 public class Fattura
         implements Rateizzabile, Stampabile {
 
@@ -37,5 +41,4 @@ public class Fattura
         return "fattura " + numero;
     }
 }
-package L09.esercizi.esempi.contabilita_v2;
 

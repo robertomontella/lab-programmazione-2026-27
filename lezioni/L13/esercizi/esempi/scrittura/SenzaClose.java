@@ -1,3 +1,5 @@
+package L13.esercizi.esempi.scrittura;
+
 import java.io.FileNotFoundException;
 import java.io.PrintWriter;
 
@@ -12,3 +14,4 @@ public class SenzaClose {
         // manca out.close()
     }
 }
+

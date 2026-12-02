@@ -1,4 +1,8 @@
+package L11.esercizi.esempi.utili;
+
 import java.util.Arrays;
+
+
 
 public class ProvaUtili {
 
@@ -16,5 +20,4 @@ public class ProvaUtili {
         System.out.println(Utili.max(numeri));
     }
 }
-package L11.esercizi.esempi.utili;
 

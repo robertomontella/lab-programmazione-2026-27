@@ -1,4 +1,8 @@
+package L11.esercizi.esercitazione.ricerche;
+
 /** Modulo: ricerca binaria su array ordinati di tipo confrontabile. */
+
+
 public class Ricerche {
 
     /** Vero se v e' in ordine non decrescente. */
@@ -61,5 +65,4 @@ public class Ricerche {
                 0, v.length - 1);
     }
 }
-package L11.esercizi.esercitazione.ricerche;
 

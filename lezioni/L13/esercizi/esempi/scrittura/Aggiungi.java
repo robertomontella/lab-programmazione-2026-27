@@ -1,3 +1,5 @@
+package L13.esercizi.esempi.scrittura;
+
 import java.io.FileWriter;
 import java.io.IOException;
 
@@ -12,3 +14,4 @@ public class Aggiungi {
         f.close();
     }
 }
+

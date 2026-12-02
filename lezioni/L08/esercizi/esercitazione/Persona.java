@@ -1,4 +1,8 @@
+package L08.esercizi.esercitazione;
+
 import java.util.Objects;
+
+
 
 /** Una persona e il suo indirizzo. */
 public class Persona implements Cloneable {
@@ -70,5 +74,4 @@ public class Persona implements Cloneable {
         return c;
     }
 }
-package L08.esercizi.esercitazione;
 

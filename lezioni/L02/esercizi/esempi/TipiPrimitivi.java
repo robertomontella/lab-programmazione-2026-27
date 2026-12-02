@@ -1,4 +1,8 @@
+package L02.esercizi.esempi;
+
 /* Lezione 2 -- I tipi primitivi: dichiarazioni, letterali, operazioni. */
+
+
 public class TipiPrimitivi {
 
     public static void main(String[] args) {
@@ -35,5 +39,4 @@ public class TipiPrimitivi {
         // int x;  System.out.println(x);   // ERRORE di compilazione
     }
 }
-package L02.esercizi.esempi;
 

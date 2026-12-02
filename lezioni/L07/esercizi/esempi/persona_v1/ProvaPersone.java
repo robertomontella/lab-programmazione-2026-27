@@ -1,4 +1,8 @@
+package L07.esercizi.esempi.persona_v1;
+
 /** Prova di Persona e Studente: cosa eredita una sottoclasse. */
+
+
 public class ProvaPersone {
 
     public static void main(String[] args) {
@@ -14,5 +18,4 @@ public class ProvaPersone {
         // p.getMatricola();   // ERRORE
     }
 }
-package L07.esercizi.esempi.persona_v1;
 

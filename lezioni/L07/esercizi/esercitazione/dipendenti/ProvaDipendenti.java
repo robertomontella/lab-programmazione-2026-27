@@ -1,4 +1,8 @@
+package L07.esercizi.esercitazione.dipendenti;
+
 /** Il personale di un'azienda: dipendenti e manager. */
+
+
 public class ProvaDipendenti {
 
     /** LEGGE l'array e somma gli stipendi. */
@@ -32,5 +36,4 @@ public class ProvaDipendenti {
         // d.getBonus();   // ERRORE: d e` un Dipendente
     }
 }
-package L07.esercizi.esercitazione.dipendenti;
 

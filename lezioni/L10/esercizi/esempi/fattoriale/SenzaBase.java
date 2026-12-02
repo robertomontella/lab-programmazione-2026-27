@@ -1,4 +1,8 @@
+package L10.esercizi.esempi.fattoriale;
+
 /** Il caso base non viene mai raggiunto. */
+
+
 public class SenzaBase {
 
     /** Nessun controllo su n < 0. */
@@ -13,5 +17,4 @@ public class SenzaBase {
         System.out.println(fattoriale(-1));
     }
 }
-package L10.esercizi.esempi.fattoriale;
 

@@ -1,4 +1,8 @@
+package L06.esercizi.esempi.counter_v5;
+
 /** Prova di Counter, versione 5: this, membri static, variabili final. */
+
+
 public class ProvaCounter {
 
     // b.getObjCount() e` voluto: compila, ma e` fuorviante (vedi slide)
@@ -29,5 +33,4 @@ public class ProvaCounter {
         // Counter.DEFAULT_MAX = 20;
     }
 }
-package L06.esercizi.esempi.counter_v5;
 

@@ -1,4 +1,8 @@
+package L08.esercizi.esempi.persona_v3;
+
 /** Una persona: nome e cognome (versione 3: equals in overload). */
+
+
 public class Persona {
 
     private final String nome;
@@ -27,5 +31,4 @@ public class Persona {
                 && cognome.equals(altra.cognome);
     }
 }
-package L08.esercizi.esempi.persona_v3;
 

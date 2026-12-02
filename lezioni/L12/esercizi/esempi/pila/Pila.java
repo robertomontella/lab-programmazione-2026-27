@@ -1,4 +1,8 @@
+package L12.esercizi.esempi.pila;
+
 /** L'ADT pila (stack): politica LIFO. */
+
+
 public interface Pila<T> {
 
     /** Mette x in cima. Pre: !isFull(). */
@@ -12,5 +16,4 @@ public interface Pila<T> {
 
     boolean isFull();
 }
-package L12.esercizi.esempi.pila;
 

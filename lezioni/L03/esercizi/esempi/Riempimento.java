@@ -1,4 +1,8 @@
+package L03.esercizi.esempi;
+
 /* Lezione 3 -- Dimensione massima e riempimento. */
+
+
 import java.util.Scanner;
 
 public class Riempimento {
@@ -28,5 +32,4 @@ public class Riempimento {
         System.out.println("esatto.length = " + esatto.length);
     }
 }
-package L03.esercizi.esempi;
 

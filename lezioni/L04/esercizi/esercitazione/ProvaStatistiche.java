@@ -1,4 +1,8 @@
+package L04.esercizi.esercitazione;
+
 import java.util.Arrays;
+
+
 
 public class ProvaStatistiche {
     public static void main(String[] args) {
@@ -17,5 +21,4 @@ public class ProvaStatistiche {
         System.out.println(vicina);
     }
 }
-package L04.esercizi.esercitazione;
 

@@ -1,4 +1,8 @@
+package L02.esercizi.esempi;
+
 /* Lezione 2 -- Costanti con final e costanti di libreria (Math). */
+
+
 import static java.lang.Math.PI;   // importa la sola costante PI
 
 public class Costanti {
@@ -26,5 +30,4 @@ public class Costanti {
         System.out.println("round(2.5) = " + Math.round(2.5));
     }
 }
-package L02.esercizi.esempi;
 

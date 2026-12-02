@@ -1,4 +1,8 @@
+package L10.esercizi.esempi.divisione_v1;
+
 import java.util.Scanner;
+
+
 
 /** Divisione intera di due numeri da tastiera. */
 public class Divisione {
@@ -17,5 +21,4 @@ public class Divisione {
         System.out.println("fine");
     }
 }
-package L10.esercizi.esempi.divisione_v1;
 

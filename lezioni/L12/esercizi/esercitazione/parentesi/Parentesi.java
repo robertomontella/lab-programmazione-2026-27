@@ -1,4 +1,8 @@
+package L12.esercizi.esercitazione.parentesi;
+
 /** Modulo: controllo del bilanciamento delle parentesi con una pila. */
+
+
 public class Parentesi {
 
     /** Vero se le parentesi di s sono bilanciate. */
@@ -24,5 +28,4 @@ public class Parentesi {
                 || (a == '{' && c == '}');
     }
 }
-package L12.esercizi.esercitazione.parentesi;
 

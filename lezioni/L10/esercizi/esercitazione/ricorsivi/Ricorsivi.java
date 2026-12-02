@@ -1,4 +1,8 @@
+package L10.esercizi.esercitazione.ricorsivi;
+
 /** Tre problemi risolti per ricorsione. */
+
+
 public class Ricorsivi {
 
     private static int chiamate = 0;
@@ -42,5 +46,4 @@ public class Ricorsivi {
         System.out.println(chiamate + " chiamate");
     }
 }
-package L10.esercizi.esercitazione.ricorsivi;
 

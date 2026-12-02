@@ -1,4 +1,8 @@
+package L08.esercizi.esempi.relazioni;
+
 /** Un libro: titolo e autore. Esiste anche fuori da una biblioteca. */
+
+
 public class Libro {
 
     private final String titolo;
@@ -22,5 +26,4 @@ public class Libro {
         return titolo + " (" + autore + ")";
     }
 }
-package L08.esercizi.esempi.relazioni;
 
