@@ -1,3 +1,4 @@
+package L05.HW5.Orario;
 /*
 Orario.java: ore (0–23) e minuti (0–59). Costruttore Orario(int o, int m) (valori fuori intervallo:
 00:00) e costruttore di copia; metodi get, nessun set. avanza(int m) sposta l’orario in avanti di m
@@ -61,6 +62,4 @@ public class Orario{
                                                         */
     }
 }
-
-package L05.HW5.Orario;
 
