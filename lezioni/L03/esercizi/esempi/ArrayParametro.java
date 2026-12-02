@@ -33,3 +33,5 @@ public class ArrayParametro {
         System.out.println("d[1] = " + d[1] + ", a[1] = " + a[1]);   // 40, 20
     }
 }
+package L03.esercizi.esempi;
+

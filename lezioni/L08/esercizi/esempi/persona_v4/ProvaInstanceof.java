@@ -27,3 +27,5 @@ public class ProvaInstanceof {
         stampaMatricola(q);
     }
 }
+package L08.esercizi.esempi.persona_v4;
+

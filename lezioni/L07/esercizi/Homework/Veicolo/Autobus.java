@@ -1,4 +1,4 @@
-package lezioni.L07.esercizi.Homework.Veicolo;
+package L07.esercizi.Homework.Veicolo;
 
 public class Autobus extends Veicolo {
     private int posti;

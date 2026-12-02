@@ -29,3 +29,5 @@ public class Concatenazione {
         System.out.println(daStringa + 1);             // 43
     }
 }
+package L02.esercizi.esempi;
+

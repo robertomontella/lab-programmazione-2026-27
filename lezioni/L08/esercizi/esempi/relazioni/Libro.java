@@ -22,3 +22,5 @@ public class Libro {
         return titolo + " (" + autore + ")";
     }
 }
+package L08.esercizi.esempi.relazioni;
+

@@ -22,3 +22,5 @@ public class Immutabile {
         System.out.println(saluto);          // ciao a tutti
     }
 }
+package L02.esercizi.esempi;
+

@@ -78,3 +78,5 @@ public class ListaConcatenata<T> {
         return s + "]";
     }
 }
+package L12.esercizi.esempi.lista;
+

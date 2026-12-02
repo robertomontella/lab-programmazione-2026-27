@@ -62,3 +62,5 @@ public class Rettangolo {
         return "\nBase = " + base + "\nAltezza = " + altezza + "\nArea = " + calcolaArea() + "\nPerimetro = " + calcolaPerimetro() + "\n";
     }
 }
+package L05.HW5.Rettangolo;
+

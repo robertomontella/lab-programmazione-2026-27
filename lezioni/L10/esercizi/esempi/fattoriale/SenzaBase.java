@@ -13,3 +13,5 @@ public class SenzaBase {
         System.out.println(fattoriale(-1));
     }
 }
+package L10.esercizi.esempi.fattoriale;
+

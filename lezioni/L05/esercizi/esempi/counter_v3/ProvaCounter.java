@@ -19,3 +19,5 @@ public class ProvaCounter {
         // c.setValue(3);   // ERRORE: non esiste
     }
 }
+package L05.esercizi.esempi.counter_v3;
+

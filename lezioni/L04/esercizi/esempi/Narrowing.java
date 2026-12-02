@@ -17,3 +17,5 @@ public class Narrowing {
         System.out.println((int) strano);   // 37888
     }
 }
+package L04.esercizi.esempi;
+

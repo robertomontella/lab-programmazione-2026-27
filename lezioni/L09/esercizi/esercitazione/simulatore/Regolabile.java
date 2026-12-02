@@ -7,3 +7,5 @@ public interface Regolabile {
 
     int getLivello();
 }
+package L09.esercizi.esercitazione.simulatore;
+

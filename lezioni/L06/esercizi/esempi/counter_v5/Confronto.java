@@ -15,3 +15,5 @@ public class Confronto {
         System.out.println(c.notEqual(d));   // true
     }
 }
+package L06.esercizi.esempi.counter_v5;
+

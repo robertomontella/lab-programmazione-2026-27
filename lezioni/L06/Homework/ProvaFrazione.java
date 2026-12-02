@@ -1,4 +1,4 @@
-package lezioni.L06.Homework;
+package L06.Homework;
 
 /*
 Il programma di prova legge da tastiera due frazioni 

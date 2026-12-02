@@ -24,3 +24,5 @@ public class PerValore {
         System.out.println("dopo:  nome vale " + nome);    // ancora diego
     }
 }
+package L03.esercizi.esempi;
+

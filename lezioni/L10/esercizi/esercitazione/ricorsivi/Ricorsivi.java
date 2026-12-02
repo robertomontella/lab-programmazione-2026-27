@@ -42,3 +42,5 @@ public class Ricorsivi {
         System.out.println(chiamate + " chiamate");
     }
 }
+package L10.esercizi.esercitazione.ricorsivi;
+

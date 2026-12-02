@@ -24,3 +24,5 @@ public class Dipendente implements Pagabile {
         return "dipendente " + nome;
     }
 }
+package L09.esercizi.esempi.contabilita_v1;
+

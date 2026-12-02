@@ -37,3 +37,5 @@ public class Fattura
         return "fattura " + numero;
     }
 }
+package L09.esercizi.esempi.contabilita_v2;
+

@@ -25,3 +25,5 @@ public class Manager extends Dipendente {
                 + ", bonus " + bonus;
     }
 }
+package L07.esercizi.esercitazione.dipendenti;
+

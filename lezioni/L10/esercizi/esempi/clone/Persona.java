@@ -20,3 +20,5 @@ public class Persona implements Cloneable {
         return nome + " " + cognome;
     }
 }
+package L10.esercizi.esempi.clone;
+

@@ -22,3 +22,5 @@ public class Fattura implements Pagabile {
         return "fattura " + numero;
     }
 }
+package L09.esercizi.esempi.contabilita_v1;
+

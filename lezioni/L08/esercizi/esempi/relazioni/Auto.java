@@ -31,3 +31,5 @@ public class Auto {
                 + ", motore " + motore;
     }
 }
+package L08.esercizi.esempi.relazioni;
+

@@ -34,3 +34,5 @@ public class Cerchio extends Forma {
                 + ", raggio " + raggio;
     }
 }
+package L07.esercizi.esercitazione.forme;
+

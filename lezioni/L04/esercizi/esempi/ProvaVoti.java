@@ -7,3 +7,5 @@ public class ProvaVoti {
         // Voti.arrotonda(2.5);  // ERRORE: private
     }
 }
+package L04.esercizi.esempi;
+

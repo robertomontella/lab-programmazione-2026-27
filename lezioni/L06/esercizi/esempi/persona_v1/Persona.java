@@ -17,3 +17,5 @@ public class Persona {
         return nascita;
     }
 }
+package L06.esercizi.esempi.persona_v1;
+

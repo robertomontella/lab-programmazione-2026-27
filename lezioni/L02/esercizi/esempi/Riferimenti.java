@@ -19,3 +19,5 @@ public class Riferimenti {
         // System.out.println(nessuno.length());   // NullPointerException a run-time
     }
 }
+package L02.esercizi.esempi;
+

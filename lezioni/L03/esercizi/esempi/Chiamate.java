@@ -16,3 +16,5 @@ public class Chiamate {
         System.out.println(Chiamate.quadrato(3));   // il modo 2 vale anche per la propria classe
     }
 }
+package L03.esercizi.esempi;
+

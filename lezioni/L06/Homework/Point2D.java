@@ -1,3 +1,5 @@
+package L06.Homework;
+
 public class Point2D {
     //Origine : costante condivisa
     public static final Point2D ORIGIN = new Point2D(0, 0);

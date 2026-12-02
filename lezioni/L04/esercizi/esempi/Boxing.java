@@ -25,3 +25,5 @@ public class Boxing {
         // int x = voti[1];   // NullPointerException
     }
 }
+package L04.esercizi.esempi;
+

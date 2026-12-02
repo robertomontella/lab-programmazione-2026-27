@@ -12,3 +12,5 @@ public interface Coda<T> {
 
     boolean isFull();
 }
+package L12.esercizi.esempi.coda;
+

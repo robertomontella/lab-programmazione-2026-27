@@ -16,3 +16,5 @@ public class Main {
         System.out.println("Secondo rettangolo: " + r2);
     }
 }
+package L05.HW5.Rettangolo;
+

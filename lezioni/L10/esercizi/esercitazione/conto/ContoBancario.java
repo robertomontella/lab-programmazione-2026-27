@@ -53,3 +53,5 @@ public class ContoBancario {
         return intestatario + ": saldo " + saldo;
     }
 }
+package L10.esercizi.esercitazione.conto;
+

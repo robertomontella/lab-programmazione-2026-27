@@ -27,3 +27,5 @@ public class ProvaCircle {
         System.out.println(Circle.getObjCount());
     }
 }
+package L06.esercizi.esercitazione;
+

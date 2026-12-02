@@ -61,3 +61,5 @@ public class Ricerche {
                 0, v.length - 1);
     }
 }
+package L11.esercizi.esercitazione.ricerche;
+

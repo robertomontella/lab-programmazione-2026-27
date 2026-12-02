@@ -43,3 +43,5 @@ public class AnalisiParola {
         System.out.printf("Stessi estremi? %b%n", prima == ultima);
     }
 }
+package L02.esercizi.esercitazione;
+

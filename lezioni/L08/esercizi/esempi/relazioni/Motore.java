@@ -33,3 +33,5 @@ public class Motore {
         return cilindrata + " cc, spento";
     }
 }
+package L08.esercizi.esempi.relazioni;
+

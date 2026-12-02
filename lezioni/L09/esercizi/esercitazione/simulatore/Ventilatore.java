@@ -58,3 +58,5 @@ public class Ventilatore
                 + velocita + "/" + MAX;
     }
 }
+package L09.esercizi.esercitazione.simulatore;
+

@@ -49,3 +49,5 @@ public class Point2D {
         return !equals(p);
     }
 }
+package L06.esercizi.esercitazione;
+

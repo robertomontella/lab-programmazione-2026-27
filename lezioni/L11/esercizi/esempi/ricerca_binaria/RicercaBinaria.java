@@ -68,3 +68,5 @@ public class RicercaBinaria {
         }
     }
 }
+package L11.esercizi.esempi.ricerca_binaria;
+

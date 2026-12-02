@@ -28,3 +28,5 @@ public class Simulatore {
                 + Accendibile.quantiAccesi(casa));
     }
 }
+package L09.esercizi.esercitazione.simulatore;
+

@@ -7,3 +7,5 @@ public interface Rateizzabile extends Pagabile {
         return importo() / numeroRate();
     }
 }
+package L09.esercizi.esempi.contabilita_v2;
+

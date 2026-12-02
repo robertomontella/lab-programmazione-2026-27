@@ -55,3 +55,5 @@ else return false;
     System.out.printf("Vocali: %d\nConsonanti: %d\nCifre: %d\nSpazi: %d\nParole: %d\n", Vocals, Cons, Cifre, Spazi,Spazi+1);
     }
 }
+package L02.HW2.ContaCaratteri.src;
+

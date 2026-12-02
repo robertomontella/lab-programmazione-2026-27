@@ -18,3 +18,5 @@ public class ProvaLista {
         System.out.println(nomi + " " + nomi.isEmpty());
     }
 }
+package L12.esercizi.esempi.lista;
+

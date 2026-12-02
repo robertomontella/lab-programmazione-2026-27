@@ -34,3 +34,5 @@ public class ConfrontoConcatenazione {
         System.out.println("stesso contenuto? " + a.equals(b));
     }
 }
+package L02.esercizi.esempi;
+

@@ -24,3 +24,5 @@ public class Parentesi {
                 || (a == '{' && c == '}');
     }
 }
+package L12.esercizi.esercitazione.parentesi;
+

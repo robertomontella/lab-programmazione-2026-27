@@ -19,3 +19,5 @@ public class Fattoriale {
         System.out.println(fattoriale(12));
     }
 }
+package L10.esercizi.esempi.fattoriale;
+

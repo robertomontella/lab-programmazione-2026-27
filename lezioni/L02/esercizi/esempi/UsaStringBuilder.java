@@ -26,3 +26,5 @@ public class UsaStringBuilder {
         System.out.println(alfabeto);     // abcdefghijklmnopqrstuvwxyz
     }
 }
+package L02.esercizi.esempi;
+

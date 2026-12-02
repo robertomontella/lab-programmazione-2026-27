@@ -44,3 +44,5 @@ public class ProvaForme {
         System.out.println(r.isQuadrato());
     }
 }
+package L07.esercizi.esercitazione.forme;
+

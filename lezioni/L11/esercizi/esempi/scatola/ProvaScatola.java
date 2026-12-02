@@ -10,3 +10,5 @@ public class ProvaScatola {
         System.out.println(n + " " + doppio);
     }
 }
+package L11.esercizi.esempi.scatola;
+

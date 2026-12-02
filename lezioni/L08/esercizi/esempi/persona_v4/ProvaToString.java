@@ -16,3 +16,5 @@ public class ProvaToString {
         System.out.println(Arrays.toString(v));
     }
 }
+package L08.esercizi.esempi.persona_v4;
+

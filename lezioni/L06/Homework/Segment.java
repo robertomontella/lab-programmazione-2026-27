@@ -1,3 +1,5 @@
+package L06.Homework;
+
 /*
 Segment.java: un segmento del piano, dato dai suoi estremi: due Point2D (la classe di oggi, da copiare nella
 cartella homework/ senza modifiche). Costruttore Segment(Point2D a, Point2D b); getA(), getB(); length();

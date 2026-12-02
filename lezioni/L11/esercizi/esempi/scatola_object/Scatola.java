@@ -15,3 +15,5 @@ public class Scatola {
         this.contenuto = contenuto;
     }
 }
+package L11.esercizi.esempi.scatola_object;
+

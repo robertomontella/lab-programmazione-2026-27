@@ -10,3 +10,5 @@ public class ProvaScatola {
         System.out.println(testo + " " + altro);
     }
 }
+package L11.esercizi.esempi.scatola_object;
+

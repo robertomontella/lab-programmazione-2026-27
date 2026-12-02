@@ -14,3 +14,5 @@ public class ProvaPersona {
         System.out.println(ora.getAnno());   // 2006
     }
 }
+package L06.esercizi.esempi.persona_v2;
+

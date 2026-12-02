@@ -26,3 +26,5 @@ public abstract class Forma {
         return "forma " + colore;
     }
 }
+package L07.esercizi.esercitazione.forme;
+

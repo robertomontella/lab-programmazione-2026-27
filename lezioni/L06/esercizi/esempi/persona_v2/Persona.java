@@ -17,3 +17,5 @@ public class Persona {
         return new Data(nascita);           // copia
     }
 }
+package L06.esercizi.esempi.persona_v2;
+

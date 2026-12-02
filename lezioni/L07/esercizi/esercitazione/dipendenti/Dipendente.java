@@ -35,3 +35,5 @@ public class Dipendente {
                 + stipendio();
     }
 }
+package L07.esercizi.esercitazione.dipendenti;
+

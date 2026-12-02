@@ -25,3 +25,5 @@ public class Parcheggio {
         return nome + ": " + occupati + "/" + posti;
     }
 }
+package L10.esercizi.esempi.parcheggio;
+

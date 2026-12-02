@@ -37,3 +37,5 @@ public class CopiaConfronto {
         System.out.println("stessi elementi ? " + uguali);     // true
     }
 }
+package L03.esercizi.esempi;
+

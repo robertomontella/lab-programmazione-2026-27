@@ -74,3 +74,5 @@ public class Counter {
         return !equals(c);
     }
 }
+package L06.esercizi.esempi.counter_v5;
+

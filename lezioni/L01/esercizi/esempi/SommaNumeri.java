@@ -17,3 +17,5 @@ public class SommaNumeri {
         return numero1 + numero2;
     }
 }
+package L01.esercizi.esempi;
+

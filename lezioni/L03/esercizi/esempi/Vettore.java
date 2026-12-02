@@ -27,3 +27,5 @@ public class Vettore {
         System.out.println("ultimo = " + voti[voti.length - 1]);
     }
 }
+package L03.esercizi.esempi;
+

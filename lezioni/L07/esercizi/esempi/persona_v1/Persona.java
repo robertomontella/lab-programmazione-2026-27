@@ -22,3 +22,5 @@ public class Persona {
         return nome + " " + cognome;
     }
 }
+package L07.esercizi.esempi.persona_v1;
+

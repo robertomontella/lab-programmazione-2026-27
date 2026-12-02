@@ -26,3 +26,5 @@ public class ProvaRicerche {
         // Ricerche.ricercaBinaria(interi, 2);   // errore
     }
 }
+package L11.esercizi.esercitazione.ricerche;
+

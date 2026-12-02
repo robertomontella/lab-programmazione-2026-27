@@ -26,3 +26,5 @@ public class Costanti {
         System.out.println("round(2.5) = " + Math.round(2.5));
     }
 }
+package L02.esercizi.esempi;
+

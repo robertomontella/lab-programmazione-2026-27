@@ -19,3 +19,5 @@ public class SommaNumeriV2 {
         in.close();
     }
 }
+package L01.esercizi.esempi;
+

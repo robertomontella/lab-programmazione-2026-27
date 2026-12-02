@@ -58,3 +58,5 @@ public class Lampada
                 + luce + "/" + MAX;
     }
 }
+package L09.esercizi.esercitazione.simulatore;
+

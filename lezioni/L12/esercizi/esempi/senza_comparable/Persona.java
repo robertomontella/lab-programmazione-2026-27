@@ -30,3 +30,5 @@ public class Persona {
                 + " (" + eta + ")";
     }
 }
+package L12.esercizi.esempi.senza_comparable;
+

@@ -6,3 +6,5 @@ public class ParcheggioPienoException
         super("parcheggio pieno");
     }
 }
+package L10.esercizi.esempi.parcheggio;
+

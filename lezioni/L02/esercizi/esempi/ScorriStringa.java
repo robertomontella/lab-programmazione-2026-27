@@ -31,3 +31,5 @@ public class ScorriStringa {
         System.out.println("' ' compare " + conta(frase, ' ') + " volte");
     }
 }
+package L02.esercizi.esempi;
+

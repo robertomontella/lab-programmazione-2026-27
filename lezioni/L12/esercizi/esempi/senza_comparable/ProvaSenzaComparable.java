@@ -10,3 +10,5 @@ public class ProvaSenzaComparable {
         System.out.println(Arrays.toString(elenco));
     }
 }
+package L12.esercizi.esempi.senza_comparable;
+

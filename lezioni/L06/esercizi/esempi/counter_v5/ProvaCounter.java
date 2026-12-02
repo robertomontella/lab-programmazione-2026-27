@@ -29,3 +29,5 @@ public class ProvaCounter {
         // Counter.DEFAULT_MAX = 20;
     }
 }
+package L06.esercizi.esempi.counter_v5;
+

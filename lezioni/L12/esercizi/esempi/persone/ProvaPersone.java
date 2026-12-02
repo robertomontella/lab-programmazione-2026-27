@@ -23,3 +23,5 @@ public class ProvaPersone {
         System.out.println(c.compare(p1, p2));
     }
 }
+package L12.esercizi.esempi.persone;
+

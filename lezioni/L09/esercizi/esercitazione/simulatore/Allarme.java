@@ -30,3 +30,5 @@ class Allarme implements Accendibile {
         return "allarme: disattivo";
     }
 }
+package L09.esercizi.esercitazione.simulatore;
+

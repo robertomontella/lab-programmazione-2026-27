@@ -21,3 +21,5 @@ public class ProvaEquals {
                 == q.hashCode());
     }
 }
+package L08.esercizi.esempi.persona_v4;
+

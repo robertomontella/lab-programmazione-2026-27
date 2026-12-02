@@ -21,3 +21,5 @@ public class ProvaObject {
         System.out.println(Arrays.equals(a, b));
     }
 }
+package L08.esercizi.esempi.persona_v3;
+

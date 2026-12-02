@@ -24,3 +24,5 @@ public class ProvaCode {
         System.out.println(numeri.dequeue() + " " + numeri);
     }
 }
+package L12.esercizi.esercitazione.code;
+

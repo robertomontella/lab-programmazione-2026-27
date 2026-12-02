@@ -12,3 +12,5 @@ public class Limiti {
         // boolean b = o instanceof Scatola<String>;
     }
 }
+package L11.esercizi.esempi.limiti;
+

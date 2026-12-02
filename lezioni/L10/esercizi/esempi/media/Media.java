@@ -25,3 +25,5 @@ public class Media {
         }
     }
 }
+package L10.esercizi.esempi.media;
+

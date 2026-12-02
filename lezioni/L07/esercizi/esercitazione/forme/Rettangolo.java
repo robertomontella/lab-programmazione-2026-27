@@ -48,3 +48,5 @@ public class Rettangolo extends Forma {
                 + " " + base + " x " + altezza;
     }
 }
+package L07.esercizi.esercitazione.forme;
+

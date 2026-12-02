@@ -51,3 +51,5 @@ public class Persona implements Cloneable {
         return (Persona) super.clone();
     }
 }
+package L08.esercizi.esempi.persona_v4;
+

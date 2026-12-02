@@ -27,3 +27,5 @@ public class Somma {
         stampaRisultato("doppia somma", somma(ris, ris));
     }
 }
+package L03.esercizi.esempi;
+

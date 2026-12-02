@@ -22,3 +22,5 @@ public class UsaArrays {
         System.out.println(Arrays.toString(d));
     }
 }
+package L04.esercizi.esempi;
+

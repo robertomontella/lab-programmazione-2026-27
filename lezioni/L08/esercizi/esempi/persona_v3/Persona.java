@@ -27,3 +27,5 @@ public class Persona {
                 && cognome.equals(altra.cognome);
     }
 }
+package L08.esercizi.esempi.persona_v3;
+

@@ -17,3 +17,5 @@ public class Studente extends Persona {
         return super.descrizione() + ", matricola " + matricola;
     }
 }
+package L08.esercizi.esempi.persona_v3;
+

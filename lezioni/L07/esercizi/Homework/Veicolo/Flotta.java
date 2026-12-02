@@ -1,4 +1,4 @@
-package lezioni.L07.esercizi.Homework.Veicolo;
+package L07.esercizi.Homework.Veicolo;
 
 public class Flotta {
     public static void main(String[] args) {

@@ -61,3 +61,5 @@ public class Studente {
         return voto >= 18 && voto <= 30;
     }
 }
+package L05.esercizi.esercitazione;
+

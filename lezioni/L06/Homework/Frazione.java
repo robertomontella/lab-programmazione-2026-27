@@ -1,4 +1,4 @@
-package lezioni.L06.Homework;
+package L06.Homework;
 /*
 Frazione.java: numeratore e denominatore int, sempre ridotti ai minimi termini e con il denominatore positivo
 (6/−8 diventa−3/4). Costruttori Frazione(int num, int den), con precondizione den diverso da 0, e

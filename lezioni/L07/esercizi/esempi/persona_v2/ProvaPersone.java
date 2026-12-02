@@ -8,3 +8,5 @@ public class ProvaPersone {
         System.out.println(s.nome);   // compila: stessa cartella
     }
 }
+package L07.esercizi.esempi.persona_v2;
+

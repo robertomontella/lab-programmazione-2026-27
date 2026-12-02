@@ -32,3 +32,5 @@ public class ProvaDipendenti {
         // d.getBonus();   // ERRORE: d e` un Dipendente
     }
 }
+package L07.esercizi.esercitazione.dipendenti;
+

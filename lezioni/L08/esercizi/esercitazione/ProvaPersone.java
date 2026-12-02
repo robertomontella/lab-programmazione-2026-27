@@ -18,3 +18,5 @@ public class ProvaPersone {
         System.out.println(p.getCitta());
     }
 }
+package L08.esercizi.esercitazione;
+

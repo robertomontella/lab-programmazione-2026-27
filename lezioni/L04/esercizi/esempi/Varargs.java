@@ -32,3 +32,5 @@ public class Varargs {
         System.out.println(d + " " + m);
     }
 }
+package L04.esercizi.esempi;
+

@@ -27,3 +27,5 @@ public class Coppia<A, B> {
         return "(" + primo + ", " + secondo + ")";
     }
 }
+package L11.esercizi.esercitazione.contenitore;
+

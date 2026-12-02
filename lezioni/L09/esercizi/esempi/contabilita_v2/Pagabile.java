@@ -11,3 +11,5 @@ public interface Pagabile {
         return somma;
     }
 }
+package L09.esercizi.esempi.contabilita_v2;
+

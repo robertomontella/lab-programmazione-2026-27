@@ -12,3 +12,5 @@ public class ProvaPagabili {
         // System.out.println(f.totale()); // errore
     }
 }
+package L09.esercizi.esempi.contabilita_v2;
+

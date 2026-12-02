@@ -14,3 +14,5 @@ public class ProvaPersone {
         // p.getMatricola();   // ERRORE
     }
 }
+package L07.esercizi.esempi.persona_v1;
+

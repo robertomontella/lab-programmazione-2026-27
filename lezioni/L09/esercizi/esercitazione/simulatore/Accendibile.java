@@ -27,3 +27,5 @@ public interface Accendibile {
         return n;
     }
 }
+package L09.esercizi.esercitazione.simulatore;
+

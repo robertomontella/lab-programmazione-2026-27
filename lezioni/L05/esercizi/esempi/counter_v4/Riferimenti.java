@@ -16,3 +16,5 @@ public class Riferimenti {
         System.out.println(c.getValue());      // 0
     }
 }
+package L05.esercizi.esempi.counter_v4;
+

@@ -1,4 +1,4 @@
-package lezioni.L07.esercizi.Homework.Veicolo;
+package L07.esercizi.Homework.Veicolo;
 
 public class Monopattino extends Veicolo {
     private double voltaggioBatteria;

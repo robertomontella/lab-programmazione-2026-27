@@ -56,3 +56,5 @@ public class Contenitore<T> {
                 Arrays.copyOf(elementi, quanti));
     }
 }
+package L11.esercizi.esercitazione.contenitore;
+

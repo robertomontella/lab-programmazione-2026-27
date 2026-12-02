@@ -40,3 +40,5 @@ public class Data {
         this.anno = anno;
     }
 }
+package L06.esercizi.esempi.persona_v1;
+

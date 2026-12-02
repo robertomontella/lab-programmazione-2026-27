@@ -6,3 +6,5 @@ public class NonTrovatoException
         super("non trovato: " + x);
     }
 }
+package L11.esercizi.esempi.ricerca_binaria;
+

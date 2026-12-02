@@ -24,3 +24,5 @@ public class ProvaPoint2D {
         stampa("p", p);
     }
 }
+package L06.esercizi.esercitazione;
+

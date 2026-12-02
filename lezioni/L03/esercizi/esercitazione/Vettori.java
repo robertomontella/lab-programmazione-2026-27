@@ -93,3 +93,5 @@ public class Vettori {
         System.out.println("media(double[]) = " + media(d));
     }
 }
+package L03.esercizi.esercitazione;
+

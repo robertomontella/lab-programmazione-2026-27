@@ -37,3 +37,5 @@ public class Persona
                 + " (" + eta + ")";
     }
 }
+package L12.esercizi.esempi.persone;
+

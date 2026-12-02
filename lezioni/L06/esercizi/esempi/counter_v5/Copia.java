@@ -16,3 +16,5 @@ public class Copia {
         System.out.println(d.getValue());   // 2
     }
 }
+package L06.esercizi.esempi.counter_v5;
+

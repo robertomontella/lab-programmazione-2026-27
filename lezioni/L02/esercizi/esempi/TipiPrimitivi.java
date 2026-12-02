@@ -35,3 +35,5 @@ public class TipiPrimitivi {
         // int x;  System.out.println(x);   // ERRORE di compilazione
     }
 }
+package L02.esercizi.esempi;
+

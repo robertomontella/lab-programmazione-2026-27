@@ -1,4 +1,4 @@
-package lezioni.L07.esercizi.Homework.Veicolo;
+package L07.esercizi.Homework.Veicolo;
 
 public abstract class Veicolo { // abstract impedisce all'utente di creare nuovi veicoli con new
         // Si usa protected per creare una variabile accessbile in tutta la classe e alle classi figlie (extends)

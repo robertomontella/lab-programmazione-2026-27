@@ -1,4 +1,4 @@
-package lezioni.L06.Homework;
+package L06.Homework;
 /*
 Misure.java: una serie di misure, per esempio le temperature di una giornata, in un double[] private final.
 Costruttore Misure(double[] valori), con precondizione di almeno un valore; getQuante(), getValore(int i),

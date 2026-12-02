@@ -22,3 +22,5 @@ public class Studente extends Persona {
                 + ", matricola " + matricola;
     }
 }
+package L07.esercizi.esempi.persona_v1;
+
